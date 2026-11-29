@@ -1,240 +1,6 @@
 {
- "updated": "2026-11-28T13:23:33.375Z",
+ "updated": "2026-11-29T13:39:08.266Z",
  "items": [
-  {
-   "name": "اجرت تعویض روغن و فیلترها بدون اجناس",
-   "unit": "۷۵۰ تا ۸۵۰ هزار تومان",
-   "min": 1300000,
-   "max": 1300000,
-   "price": 1300000,
-   "cat": "روغن",
-   "source": "نبض قیمت",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%b1%d9%88%d8%ba%d9%86-%d9%85%d9%88%d8%aa%d9%88%d8%b1-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%d9%87%d8%b2/",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "مرغ کامل",
-   "unit": "کیلوگرم",
-   "min": 350000,
-   "max": 350000,
-   "price": 350000,
-   "cat": "پروتئین",
-   "source": "نبض قیمت",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa-%d9%85%d8%b1%d8%ba-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%d9%85%d8%b1%d8%ba-%da%a9/",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "فیله مرغ",
-   "unit": "کیلوگرم",
-   "min": 873000,
-   "max": 873000,
-   "price": 873000,
-   "cat": "پروتئین",
-   "source": "نبض قیمت",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa-%d9%85%d8%b1%d8%ba-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%d9%85%d8%b1%d8%ba-%da%a9/",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "ران مرغ با پوست و کمر",
-   "unit": "کیلوگرم",
-   "min": 280000,
-   "max": 280000,
-   "price": 280000,
-   "cat": "پروتئین",
-   "source": "نبض قیمت",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa-%d9%85%d8%b1%d8%ba-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%d9%85%d8%b1%d8%ba-%da%a9/",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "ران مرغ بدون پوست و بدون کمر",
-   "unit": "کیلوگرم",
-   "min": 424800,
-   "max": 424800,
-   "price": 424800,
-   "cat": "پروتئین",
-   "source": "نبض قیمت",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa-%d9%85%d8%b1%d8%ba-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%d9%85%d8%b1%d8%ba-%da%a9/",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "مخلوط بال و بازوی مرغ ساده",
-   "unit": "کیلوگرم",
-   "min": 410000,
-   "max": 410000,
-   "price": 410000,
-   "cat": "پروتئین",
-   "source": "نبض قیمت",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa-%d9%85%d8%b1%d8%ba-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%d9%85%d8%b1%d8%ba-%da%a9/",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "سینه مرغ با استخوان",
-   "unit": "کیلوگرم",
-   "min": 603000,
-   "max": 603000,
-   "price": 603000,
-   "cat": "پروتئین",
-   "source": "نبض قیمت",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa-%d9%85%d8%b1%d8%ba-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%d9%85%d8%b1%d8%ba-%da%a9/",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "مرغ کامل تازه کشتار روز",
-   "unit": "کیلوگرم",
-   "min": 380000,
-   "max": 450000,
-   "price": null,
-   "cat": "پروتئین",
-   "source": "نبض قیمت",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa-%d9%85%d8%b1%d8%ba-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%d9%85%d8%b1%d8%ba-%da%a9/",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "سینه مرغ بدون استخوان ممتاز",
-   "unit": "کیلوگرم",
-   "min": 698000,
-   "max": 698000,
-   "price": 698000,
-   "cat": "پروتئین",
-   "source": "نبض قیمت",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa-%d9%85%d8%b1%d8%ba-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%d9%85%d8%b1%d8%ba-%da%a9/",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "سینه مرغ با استخوان و بدون پوست",
-   "unit": "کیلوگرم",
-   "min": 614500,
-   "max": 614500,
-   "price": 614500,
-   "cat": "پروتئین",
-   "source": "نبض قیمت",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa-%d9%85%d8%b1%d8%ba-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%d9%85%d8%b1%d8%ba-%da%a9/",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "ران کامل مرغ ممتاز",
-   "unit": "کیلوگرم",
-   "min": 480000,
-   "max": 480000,
-   "price": 480000,
-   "cat": "پروتئین",
-   "source": "نبض قیمت",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa-%d9%85%d8%b1%d8%ba-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%d9%85%d8%b1%d8%ba-%da%a9/",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "ران مرغ",
-   "unit": "کیلوگرم",
-   "min": 326500,
-   "max": 326500,
-   "price": 326500,
-   "cat": "پروتئین",
-   "source": "نبض قیمت",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa-%d9%85%d8%b1%d8%ba-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%d9%85%d8%b1%d8%ba-%da%a9/",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "مرغ منجمد درب سردخانه",
-   "unit": "کیلوگرم",
-   "min": 261000,
-   "max": 261000,
-   "price": 261000,
-   "cat": "پروتئین",
-   "source": "نبض قیمت",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa-%d9%85%d8%b1%d8%ba-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%d9%85%d8%b1%d8%ba-%da%a9/",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "مرغ منجمد مصرف‌کننده",
-   "unit": "کیلوگرم",
-   "min": 285000,
-   "max": 285000,
-   "price": 285000,
-   "cat": "پروتئین",
-   "source": "نبض قیمت",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa-%d9%85%d8%b1%d8%ba-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%d9%85%d8%b1%d8%ba-%da%a9/",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "کل واحدهای مرغداری کشور",
-   "unit": "کیلوگرم",
-   "min": 20026,
-   "max": 20026,
-   "price": 20026,
-   "cat": "پروتئین",
-   "source": "وانا نیوز",
-   "url": "https://vananews.com/fa/news/669591/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%B1%D8%BA-%D8%A8%D9%87-400-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D9%85%DB%8C-%D8%B1%D8%B3%D8%AF-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%B2%DB%8C%D8%A7%D9%86-60-%D9%87%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AA%D9%88%D9%85%D8%A7%D9%86%DB%8C-%D9%85%D8%B1%D8%BA%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%88-%D8%AA%D9%88%D9%82%D9%81-%D8%AA%D9%88%D9%84%DB%8C%D8%AF",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "هزینه تولید مرغ زنده به روایت اتحادیه",
-   "unit": "کیلوگرم",
-   "min": 260000,
-   "max": 260000,
-   "price": 260000,
-   "cat": "پروتئین",
-   "source": "وانا نیوز",
-   "url": "https://vananews.com/fa/news/669591/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%B1%D8%BA-%D8%A8%D9%87-400-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D9%85%DB%8C-%D8%B1%D8%B3%D8%AF-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%B2%DB%8C%D8%A7%D9%86-60-%D9%87%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AA%D9%88%D9%85%D8%A7%D9%86%DB%8C-%D9%85%D8%B1%D8%BA%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%88-%D8%AA%D9%88%D9%82%D9%81-%D8%AA%D9%88%D9%84%DB%8C%D8%AF",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "قیمت تعادلی پیشنهادی مرغ گرم",
-   "unit": "کیلوگرم",
-   "min": 400000,
-   "max": 400000,
-   "price": 400000,
-   "cat": "پروتئین",
-   "source": "وانا نیوز",
-   "url": "https://vananews.com/fa/news/669591/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%B1%D8%BA-%D8%A8%D9%87-400-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D9%85%DB%8C-%D8%B1%D8%B3%D8%AF-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%B2%DB%8C%D8%A7%D9%86-60-%D9%87%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AA%D9%88%D9%85%D8%A7%D9%86%DB%8C-%D9%85%D8%B1%D8%BA%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%88-%D8%AA%D9%88%D9%82%D9%81-%D8%AA%D9%88%D9%84%DB%8C%D8%AF",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
-  {
-   "name": "زیان انباشته برآوردی مرغداران",
-   "unit": "کیلوگرم",
-   "min": 60000,
-   "max": 60000,
-   "price": 60000,
-   "cat": "پروتئین",
-   "source": "وانا نیوز",
-   "url": "https://vananews.com/fa/news/669591/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%B1%D8%BA-%D8%A8%D9%87-400-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D9%85%DB%8C-%D8%B1%D8%B3%D8%AF-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%B2%DB%8C%D8%A7%D9%86-60-%D9%87%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AA%D9%88%D9%85%D8%A7%D9%86%DB%8C-%D9%85%D8%B1%D8%BA%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%88-%D8%AA%D9%88%D9%82%D9%81-%D8%AA%D9%88%D9%84%DB%8C%D8%AF",
-   "date": "2026-11-01",
-   "reportDate": "2026-11-01",
-   "kind": "scraped"
-  },
   {
    "name": "هر کیلو تخم‌مرغ فله‌ای در میادین تهران، گزارش ۸ آبان",
    "unit": "کیلوگرم",
@@ -7917,6 +7683,84 @@
    "date": "2026-11-27",
    "reportDate": "2026-11-27",
    "kind": "scraped"
+  },
+  {
+   "name": "مرغ زنده در مرغداری",
+   "unit": "کیلوگرم",
+   "min": 260000,
+   "max": 260000,
+   "price": 260000,
+   "cat": "پروتئین",
+   "source": "وانا نیوز",
+   "url": "https://vananews.com/fa/news/671486/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%B1%D8%BA-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-8-%D8%A2%D8%B0%D8%B1-1405-%D8%AC%D8%AF%D9%88%D9%84-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%AC-%D8%AA%D8%A7%D8%B2%D9%87-%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D9%85%D8%B1%D8%BA-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-400-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "date": "2026-11-29",
+   "reportDate": "2026-11-29",
+   "kind": "scraped"
+  },
+  {
+   "name": "مرغ گرم در عمده‌فروشی",
+   "unit": "کیلوگرم",
+   "min": 350000,
+   "max": 350000,
+   "price": 350000,
+   "cat": "پروتئین",
+   "source": "وانا نیوز",
+   "url": "https://vananews.com/fa/news/671486/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%B1%D8%BA-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-8-%D8%A2%D8%B0%D8%B1-1405-%D8%AC%D8%AF%D9%88%D9%84-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%AC-%D8%AA%D8%A7%D8%B2%D9%87-%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D9%85%D8%B1%D8%BA-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-400-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "date": "2026-11-29",
+   "reportDate": "2026-11-29",
+   "kind": "scraped"
+  },
+  {
+   "name": "مرغ گرم در خرده‌فروشی",
+   "unit": "کیلوگرم",
+   "min": 380000,
+   "max": 380000,
+   "price": 380000,
+   "cat": "پروتئین",
+   "source": "وانا نیوز",
+   "url": "https://vananews.com/fa/news/671486/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%B1%D8%BA-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-8-%D8%A2%D8%B0%D8%B1-1405-%D8%AC%D8%AF%D9%88%D9%84-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%AC-%D8%AA%D8%A7%D8%B2%D9%87-%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D9%85%D8%B1%D8%BA-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-400-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "date": "2026-11-29",
+   "reportDate": "2026-11-29",
+   "kind": "scraped"
+  },
+  {
+   "name": "ران مرغ",
+   "unit": "کیلوگرم",
+   "min": 380000,
+   "max": 380000,
+   "price": 380000,
+   "cat": "پروتئین",
+   "source": "وانا نیوز",
+   "url": "https://vananews.com/fa/news/671486/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%B1%D8%BA-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-8-%D8%A2%D8%B0%D8%B1-1405-%D8%AC%D8%AF%D9%88%D9%84-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%AC-%D8%AA%D8%A7%D8%B2%D9%87-%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D9%85%D8%B1%D8%BA-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-400-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "date": "2026-11-29",
+   "reportDate": "2026-11-29",
+   "kind": "scraped"
+  },
+  {
+   "name": "سینه مرغ",
+   "unit": "کیلوگرم",
+   "min": 750000,
+   "max": 750000,
+   "price": 750000,
+   "cat": "پروتئین",
+   "source": "وانا نیوز",
+   "url": "https://vananews.com/fa/news/671486/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%B1%D8%BA-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-8-%D8%A2%D8%B0%D8%B1-1405-%D8%AC%D8%AF%D9%88%D9%84-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%AC-%D8%AA%D8%A7%D8%B2%D9%87-%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D9%85%D8%B1%D8%BA-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-400-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "date": "2026-11-29",
+   "reportDate": "2026-11-29",
+   "kind": "scraped"
+  },
+  {
+   "name": "فیله مرغ",
+   "unit": "کیلوگرم",
+   "min": 850000,
+   "max": 850000,
+   "price": 850000,
+   "cat": "پروتئین",
+   "source": "وانا نیوز",
+   "url": "https://vananews.com/fa/news/671486/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%B1%D8%BA-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-8-%D8%A2%D8%B0%D8%B1-1405-%D8%AC%D8%AF%D9%88%D9%84-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%AC-%D8%AA%D8%A7%D8%B2%D9%87-%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D9%85%D8%B1%D8%BA-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-400-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "date": "2026-11-29",
+   "reportDate": "2026-11-29",
+   "kind": "scraped"
   }
  ],
  "log": [
@@ -7925,77 +7769,91 @@
    "name": "اقتصادنیوز",
    "status": "ok",
    "msg": "1 گزارش پیدا شد",
-   "at": "2026-11-28T13:23:05.621Z"
+   "at": "2026-11-29T13:38:25.188Z"
   },
   {
    "id": "didbaniran",
    "name": "دیدبان ایران",
    "status": "error",
    "msg": "لینکی با عنوان قیمت کالا در صفحه فهرست نبود (آدرس فهرست یا قالب صفحه را بررسی کنید)",
-   "at": "2026-11-28T13:23:09.981Z"
+   "at": "2026-11-29T13:38:29.317Z"
   },
   {
    "id": "ecoiran",
    "name": "اکوایران",
    "status": "ok",
    "msg": "3 گزارش پیدا شد",
-   "at": "2026-11-28T13:23:14.086Z"
+   "at": "2026-11-29T13:38:33.651Z"
   },
   {
    "id": "nabzgheymat",
    "name": "نبض قیمت",
    "status": "error",
    "msg": "لینکی با عنوان قیمت کالا در صفحه فهرست نبود (آدرس فهرست یا قالب صفحه را بررسی کنید)",
-   "at": "2026-11-28T13:23:18.518Z"
+   "at": "2026-11-29T13:38:46.732Z"
   },
   {
    "id": "vananews",
    "name": "وانا نیوز",
    "status": "ok",
-   "msg": "1 گزارش پیدا شد",
-   "at": "2026-11-28T13:23:22.677Z"
+   "msg": "2 گزارش پیدا شد",
+   "at": "2026-11-29T13:38:50.902Z"
   },
   {
    "id": "avash",
    "name": "آواش",
-   "status": "error",
-   "msg": "لینکی با عنوان قیمت کالا در صفحه فهرست نبود (آدرس فهرست یا قالب صفحه را بررسی کنید)",
-   "at": "2026-11-28T13:23:26.821Z"
+   "status": "ok",
+   "msg": "1 گزارش پیدا شد",
+   "at": "2026-11-29T13:38:55.200Z"
   },
   {
    "id": "eghtesadnews:%D8%A7%D9%85%D8%B3%D8%A7%D9%84",
    "name": "اقتصادنیوز",
    "status": "error",
    "msg": "جدول قیمت قابل تشخیص نبود",
-   "at": "2026-11-28T13:23:30.706Z"
+   "at": "2026-11-29T13:39:00.118Z"
+  },
+  {
+   "id": "ecoiran:D8%A7%D9%87-%D8%A7%D8%B3%D8%AA",
+   "name": "اکوایران",
+   "status": "error",
+   "msg": "جدول قیمت قابل تشخیص نبود",
+   "at": "2026-11-29T13:39:01.290Z"
   },
   {
    "id": "ecoiran:D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
    "name": "اکوایران",
    "status": "error",
    "msg": "جدول قیمت قابل تشخیص نبود",
-   "at": "2026-11-28T13:23:31.542Z"
+   "at": "2026-11-29T13:39:01.952Z"
   },
   {
    "id": "ecoiran:D8%AA-%D9%82%D8%B1%D9%85%D8%B2",
    "name": "اکوایران",
    "status": "error",
    "msg": "جدول قیمت قابل تشخیص نبود",
-   "at": "2026-11-28T13:23:31.845Z"
+   "at": "2026-11-29T13:39:02.628Z"
   },
   {
-   "id": "ecoiran:D8%AA-%D8%A7%D8%B1%D8%B2%DB%8C",
-   "name": "اکوایران",
-   "status": "error",
-   "msg": "جدول قیمت قابل تشخیص نبود",
-   "at": "2026-11-28T13:23:32.259Z"
+   "id": "vananews:D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "name": "وانا نیوز",
+   "status": "ok",
+   "msg": "6 قلم · 2026-11-29",
+   "at": "2026-11-29T13:39:03.713Z"
   },
   {
    "id": "vananews:D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
    "name": "وانا نیوز",
    "status": "error",
    "msg": "جدول قیمت قابل تشخیص نبود",
-   "at": "2026-11-28T13:23:33.374Z"
+   "at": "2026-11-29T13:39:07.086Z"
+  },
+  {
+   "id": "avash:D8%BA-%D8%AC%D8%AF%D9%88%D9%84",
+   "name": "آواش",
+   "status": "error",
+   "msg": "جدول قیمت قابل تشخیص نبود",
+   "at": "2026-11-29T13:39:08.265Z"
   }
  ]
 }
