@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:31:55+00:00",
+ "updated": "2026-12-11T05:49:50+00:00",
  "items": [
   {
    "name": "وانت آریسان",
@@ -252,62 +252,12 @@
    "kind": "scraped"
   },
   {
-   "name": "کاهش یافت و چهار میلیارد و",
-   "price": 595000000,
-   "agency": 0,
-   "cat": "سایر",
-   "source": "mardomsalari.ir",
-   "url": "https://www.mardomsalari.ir/news/291891/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B1%DB%8C%D8%B2%D8%B4-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AE%D9%88%D8%B1%D8%AF-%D8%AF%D9%86%D8%A7-%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%DB%B5%DB%B9%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%AC%D8%AF%D9%88%D9%84",
-   "reportDate": "2026-12-10",
-   "kind": "scraped"
-  },
-  {
-   "name": "ارزان شد و به چهار میلیارد و",
-   "price": 550000000,
-   "agency": 0,
-   "cat": "سایر",
-   "source": "mardomsalari.ir",
-   "url": "https://www.mardomsalari.ir/news/291891/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B1%DB%8C%D8%B2%D8%B4-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AE%D9%88%D8%B1%D8%AF-%D8%AF%D9%86%D8%A7-%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%DB%B5%DB%B9%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%AC%D8%AF%D9%88%D9%84",
-   "reportDate": "2026-12-10",
-   "kind": "scraped"
-  },
-  {
-   "name": "کاهش یافت و سه میلیارد و",
-   "price": 268000000,
-   "agency": 0,
-   "cat": "سایر",
-   "source": "mardomsalari.ir",
-   "url": "https://www.mardomsalari.ir/news/291891/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B1%DB%8C%D8%B2%D8%B4-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AE%D9%88%D8%B1%D8%AF-%D8%AF%D9%86%D8%A7-%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%DB%B5%DB%B9%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%AC%D8%AF%D9%88%D9%84",
-   "reportDate": "2026-12-10",
-   "kind": "scraped"
-  },
-  {
-   "name": "ارزان شد و به یک میلیارد و",
-   "price": 985000000,
-   "agency": 0,
-   "cat": "سایر",
-   "source": "mardomsalari.ir",
-   "url": "https://www.mardomsalari.ir/news/291891/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B1%DB%8C%D8%B2%D8%B4-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AE%D9%88%D8%B1%D8%AF-%D8%AF%D9%86%D8%A7-%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%DB%B5%DB%B9%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%AC%D8%AF%D9%88%D9%84",
-   "reportDate": "2026-12-10",
-   "kind": "scraped"
-  },
-  {
-   "name": "گران شد و در سطح دو میلیارد و",
-   "price": 525000000,
-   "agency": 0,
-   "cat": "سایر",
-   "source": "mardomsalari.ir",
-   "url": "https://www.mardomsalari.ir/news/291891/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B1%DB%8C%D8%B2%D8%B4-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AE%D9%88%D8%B1%D8%AF-%D8%AF%D9%86%D8%A7-%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%DB%B5%DB%B9%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%AC%D8%AF%D9%88%D9%84",
-   "reportDate": "2026-12-10",
-   "kind": "scraped"
-  },
-  {
    "name": "پارس نوآ",
    "price": 3390000000,
    "agency": 1459000000,
    "cat": "سایر",
-   "source": "mardomsalari.ir",
-   "url": "https://www.mardomsalari.ir/news/291891/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B1%DB%8C%D8%B2%D8%B4-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AE%D9%88%D8%B1%D8%AF-%D8%AF%D9%86%D8%A7-%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%DB%B5%DB%B9%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%AC%D8%AF%D9%88%D9%84",
+   "source": "khabaronline.ir",
+   "url": "https://www.khabaronline.ir/news/2312867/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B9-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B1%DB%8C%D8%B2%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AE%D9%88%D8%B1%D8%AF-%D8%AF%D9%86%D8%A7",
    "reportDate": "2026-12-10",
    "kind": "scraped"
   },
@@ -352,12 +302,72 @@
    "kind": "scraped"
   },
   {
+   "name": "ارزان شد و به یک میلیارد و",
+   "price": 985000000,
+   "agency": 0,
+   "cat": "سایر",
+   "source": "hamshahrionline.ir",
+   "url": "https://www.hamshahrionline.ir/news/1093289/%D8%B1%DB%8C%D8%B2%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D9%88-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2",
+   "reportDate": "2026-12-10",
+   "kind": "scraped"
+  },
+  {
    "name": "ارزان شد و در سطح",
    "price": 6350000000,
    "agency": 0,
    "cat": "سایر",
    "source": "hamshahrionline.ir",
    "url": "https://www.hamshahrionline.ir/news/1093289/%D8%B1%DB%8C%D8%B2%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D9%88-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2",
+   "reportDate": "2026-12-10",
+   "kind": "scraped"
+  },
+  {
+   "name": "ی به سه میلیارد و",
+   "price": 570000000,
+   "agency": 0,
+   "cat": "سایر",
+   "source": "nournews.ir",
+   "url": "https://nournews.ir/fa/news/371554/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A2%D8%B0%D8%B1-%D8%B4%D9%88%DA%A9-%D9%BE%DB%8C%D8%B4-%D9%81%D8%B1%D9%88%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%D8%AF%D9%88%D9%84-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7",
+   "reportDate": "2026-12-10",
+   "kind": "scraped"
+  },
+  {
+   "name": "کاهش یافت و چهار میلیارد و",
+   "price": 550000000,
+   "agency": 0,
+   "cat": "سایر",
+   "source": "nournews.ir",
+   "url": "https://nournews.ir/fa/news/371554/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A2%D8%B0%D8%B1-%D8%B4%D9%88%DA%A9-%D9%BE%DB%8C%D8%B4-%D9%81%D8%B1%D9%88%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%D8%AF%D9%88%D9%84-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7",
+   "reportDate": "2026-12-10",
+   "kind": "scraped"
+  },
+  {
+   "name": "ی در بازار سه میلیارد و",
+   "price": 268000000,
+   "agency": 0,
+   "cat": "سایر",
+   "source": "nournews.ir",
+   "url": "https://nournews.ir/fa/news/371554/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A2%D8%B0%D8%B1-%D8%B4%D9%88%DA%A9-%D9%BE%DB%8C%D8%B4-%D9%81%D8%B1%D9%88%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%D8%AF%D9%88%D9%84-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7",
+   "reportDate": "2026-12-10",
+   "kind": "scraped"
+  },
+  {
+   "name": "ارزان شد و در سطح شش میلیارد و",
+   "price": 350000000,
+   "agency": 0,
+   "cat": "سایر",
+   "source": "nournews.ir",
+   "url": "https://nournews.ir/fa/news/371554/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A2%D8%B0%D8%B1-%D8%B4%D9%88%DA%A9-%D9%BE%DB%8C%D8%B4-%D9%81%D8%B1%D9%88%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%D8%AF%D9%88%D9%84-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7",
+   "reportDate": "2026-12-10",
+   "kind": "scraped"
+  },
+  {
+   "name": "ی در بازار هفت میلیارد و",
+   "price": 770000000,
+   "agency": 0,
+   "cat": "سایر",
+   "source": "nournews.ir",
+   "url": "https://nournews.ir/fa/news/371554/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A2%D8%B0%D8%B1-%D8%B4%D9%88%DA%A9-%D9%BE%DB%8C%D8%B4-%D9%81%D8%B1%D9%88%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%D8%AF%D9%88%D9%84-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7",
    "reportDate": "2026-12-10",
    "kind": "scraped"
   },
@@ -625,11 +635,11 @@
  "log": [
   {
    "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2312867/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B9-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B1%DB%8C%D8%B2%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AE%D9%88%D8%B1%D8%AF-%D8%AF%D9%86%D8%A7",
+   "url": "https://www.khabaronline.ir/news/2312432/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B8-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%85%D8%AD%D8%A8%D9%88%D8%A8",
    "status": "ok",
    "count": 50,
-   "date": "2026-12-10",
-   "title": "قیمت خودرو امروز ۱۹ آذر ۱۴۰۵/ ریزش قیمت خودرو کلید خورد؛ دنا ۴ میلیارد"
+   "date": "2026-12-09",
+   "title": "قیمت خودرو امروز ۱۸ آذرماه ۱۴۰۵/ افزایش سنگین قیمت خودروهای محبوب در ب"
   },
   {
    "source": "qudsonline.ir",
@@ -640,28 +650,13 @@
    "title": "قیمت محصولات ایران خودرو امروز چهارشنبه ۱۸ آذر ۱۴۰۵/ کدام خودروها امرو"
   },
   {
-   "source": "qudsonline.ir",
-   "url": "https://www.qudsonline.ir/news/1179775/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%DA%A9%D8%A7%D9%87%D8%B4-%DB%B6%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86%DB%8C",
-   "status": "ok",
-   "count": 14,
-   "date": "2026-12-10",
-   "title": "قیمت محصولات ایران خودرو امروز پنجشنبه ۱۹ آذر ۱۴۰۵/ کاهش ۶۵ میلیونی دن"
-  },
-  {
-   "source": "rokna.net",
-   "url": "https://www.rokna.net/بخش-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-65/1272490-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-%D9%87%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A2%D8%B0%D8%B1-%DA%A9%D8%AF%D8%A7%D9%85-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7-%DA%AF%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF-%D8%AC%D8%AF%D9%88%D9%84-%DA%A9%D8%A7%D9%85%D9%84",
+   "source": "shahrekhabar.com",
+   "url": "https://www.shahrekhabar.com/news/179670480046498",
    "status": "error",
-   "count": 0,
-   "date": "2026-12-07",
-   "error": "'ascii' codec can't encode characters in position 5-7: ordinal not in range(128)"
-  },
-  {
-   "source": "ettelaat.com",
-   "url": "https://www.ettelaat.com/news/182637/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5",
-   "status": "ok",
-   "count": 27,
+   "count": 1,
    "date": "2026-12-08",
-   "title": "تغییر شدید قیمت خودروهای ایران خودرو امروز سه‌شنبه ۱۷ آذر ۱۴۰۵ +جدول"
+   "title": "قیمت محصولات ایران‌خودرو و سایپا امروز ۱۷ آذرماه ۱۴۰۵/ کاهش قیمت خودرو",
+   "error": "جدول قیمت کافی پیدا نشد"
   },
   {
    "source": "ettelaat.com",
@@ -670,15 +665,6 @@
    "count": 27,
    "date": "2026-12-09",
    "title": "تغییر شدید قیمت خودروهای ایران خودرو امروز چهارشنبه ۱۸ آذر ۱۴۰۵ + جدول"
-  },
-  {
-   "source": "shahrekhabar.com",
-   "url": "https://www.shahrekhabar.com/news/179670480046498",
-   "status": "error",
-   "count": 1,
-   "date": "2026-12-08",
-   "title": "قیمت محصولات ایران‌خودرو و سایپا امروز ۱۷ آذرماه ۱۴۰۵/ کاهش قیمت خودرو",
-   "error": "جدول قیمت کافی پیدا نشد"
   },
   {
    "source": "ettelaat.com",
@@ -721,6 +707,30 @@
    "title": "قیمت محصولات سایپا امروز پنجشنبه ۱۹ آذر ۱۴۰۵/ خودرو امروز افزایشی است "
   },
   {
+   "source": "khabaronline.ir",
+   "url": "https://www.khabaronline.ir/news/2312867/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B9-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B1%DB%8C%D8%B2%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AE%D9%88%D8%B1%D8%AF-%D8%AF%D9%86%D8%A7",
+   "status": "ok",
+   "count": 50,
+   "date": "2026-12-10",
+   "title": "قیمت خودرو امروز ۱۹ آذر ۱۴۰۵/ ریزش قیمت خودرو کلید خورد؛ دنا ۴ میلیارد"
+  },
+  {
+   "source": "qudsonline.ir",
+   "url": "https://www.qudsonline.ir/news/1179775/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%DA%A9%D8%A7%D9%87%D8%B4-%DB%B6%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86%DB%8C",
+   "status": "ok",
+   "count": 14,
+   "date": "2026-12-10",
+   "title": "قیمت محصولات ایران خودرو امروز پنجشنبه ۱۹ آذر ۱۴۰۵/ کاهش ۶۵ میلیونی دن"
+  },
+  {
+   "source": "rokna.net",
+   "url": "https://www.rokna.net/بخش-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-65/1273252-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1",
+   "status": "error",
+   "count": 0,
+   "date": "2026-12-10",
+   "error": "'ascii' codec can't encode characters in position 5-7: ordinal not in range(128)"
+  },
+  {
    "source": "nabzgheymat.ir",
    "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d9%be%d9%86%d8%ac%d8%b4%d9%86%d8%a8%d9%87-%db%b1%db%b9-%d8%a2/",
    "status": "ok",
@@ -729,28 +739,21 @@
    "title": "قیمت خودرو های سایپا امروز پنجشنبه ۱۹ آذر ۱۴۰۵ یکدست نماند │ قرارداد و"
   },
   {
-   "source": "mardomsalari.ir",
-   "url": "https://www.mardomsalari.ir/news/291891/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B1%DB%8C%D8%B2%D8%B4-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AE%D9%88%D8%B1%D8%AF-%D8%AF%D9%86%D8%A7-%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%DB%B5%DB%B9%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%AC%D8%AF%D9%88%D9%84",
-   "status": "ok",
-   "count": 53,
+   "source": "vista.ir",
+   "url": "https://vista.ir/2612/343/k4bn6/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5%D8%9B-%D8%AC%D8%AF%D9%88%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D9%BE%DA%98%D9%88-%DB%B2%DB%B0%DB%B7-%D8%AF%D9%86%D8%A7-%D8%AA%D8%A7%D8%B1%D8%A7-%D8%B4%D8%A7%D9%87%DB%8C%D9%86-%DA%A9%D9%88%DB%8C%DB%8C%DA%A9-%D9%88-%D8%B3%D8%A7%DB%8C%D9%86",
+   "status": "error",
+   "count": 1,
    "date": "2026-12-10",
-   "title": "قیمت خودرو امروز ۱۹ آذر ۱۴۰۵/ ریزش قیمت خودرو کلید خورد؛ دنا ۴ میلیارد"
+   "title": "قیمت خودرو ایران خودرو و سایپا امروز ۱۹ آذر ۱۴۰۵؛ جدول جدید قیمت پژو ۲",
+   "error": "جدول قیمت کافی پیدا نشد"
   },
   {
-   "source": "6asr.ir",
-   "url": "https://6asr.ir/news/economic/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5%D8%9B-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D9%82%DB%8C/",
+   "source": "afkarnews.com",
+   "url": "https://www.afkarnews.com/%D8%A8%D8%AE%D8%B4-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-4/1422044-%D8%AC%D8%AF%DB%8C%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%87%D8%A7%DB%8C-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1",
    "status": "ok",
-   "count": 73,
-   "date": "2026-12-08",
-   "title": "قیمت خودرو امروز ۱۷ آذر ۱۴۰۵؛ بازگشت قیمت‌ها پس از ریزش سنگین بازار، ه"
-  },
-  {
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2312432/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B8-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%85%D8%AD%D8%A8%D9%88%D8%A8",
-   "status": "ok",
-   "count": 50,
-   "date": "2026-12-09",
-   "title": "قیمت خودرو امروز ۱۸ آذرماه ۱۴۰۵/ افزایش سنگین قیمت خودروهای محبوب در ب"
+   "count": 27,
+   "date": "2026-12-10",
+   "title": "جدیدترین قیمت خودرو‌های سایپا امروز پنجشنبه ۱۹ آذر ۱۴۰۵"
   }
  ]
 }
