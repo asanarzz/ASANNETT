@@ -1,254 +1,94 @@
 {
- "updated": "2026-12-13T05:57:40+00:00",
+ "updated": "2026-12-13T21:25:59+00:00",
  "items": [
   {
-   "name": "وانت آریسان",
-   "price": 2190000000,
-   "agency": 2181000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "وانت آریسان (مانیتور)",
-   "price": 2250000000,
-   "agency": 2211000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "سورن (TU5P)",
-   "price": 3240000000,
-   "agency": 2381000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "سورن XU7P (رینگ فولادی)",
-   "price": 2590000000,
-   "agency": 2258000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "سورن XU7P",
-   "price": 2660000000,
-   "agency": 2297000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "سورن پلاس دوگانه‌سوز (کپسول کوچک)",
-   "price": 3320000000,
-   "agency": 2458000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "سورن پلاس دوگانه‌سوز (کپسول بزرگ)",
-   "price": 3470000000,
-   "agency": 2464000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "دنا پلاس MT6 (رینگ فولادی)",
-   "price": 3310000000,
-   "agency": 2944000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "دنا پلاس MT6",
-   "price": 3370000000,
-   "agency": 3015000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "دنا پلاس اتوماتیک",
-   "price": 4370000000,
-   "agency": 3676000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "پژو 207 موتور TU3",
-   "price": 2790000000,
-   "agency": 2435000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "پژو 207 دنده‌ای (هیدرولیک)",
-   "price": 3000000000,
-   "agency": 2548000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "پژو 207 دنده‌ای (برقی)",
-   "price": 3130000000,
-   "agency": 2571000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "پژو 207 دنده‌ای پانوراما (رینگ فولادی)",
-   "price": 3420000000,
-   "agency": 2669000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "پژو 207 دنده‌ای پانوراما",
-   "price": 3490000000,
-   "agency": 2703000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "پژو 207 اتوماتیک",
-   "price": 4400000000,
-   "agency": 3068000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "پژو 207 اتوماتیک پانوراما",
-   "price": 4620000000,
-   "agency": 3129000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "راناپلاس",
-   "price": 2630000000,
-   "agency": 2145000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "تارا دستی V1",
-   "price": 3180000000,
-   "agency": 2901000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "تارا اتوماتیک V4",
-   "price": 4210000000,
-   "agency": 3665000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "تارا اتوماتیک (توربو)",
-   "price": 4600000000,
-   "agency": 3865000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "هایما اس 5 ( S5 ) پرو",
-   "price": 5900000000,
-   "agency": 4079000000,
-   "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
-   "kind": "scraped"
-  },
-  {
-   "name": "هایما اس 7 ( S7 ) پرو",
-   "price": 7400000000,
+   "name": "پژو 207 پانوراما",
+   "price": 430000000,
    "agency": 0,
    "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
+   "source": "vista.ir",
+   "url": "https://vista.ir/t/3/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%E2%80%8C+%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+   "reportDate": "2026-12-13",
+   "kind": "scraped"
+  },
+  {
+   "name": "و تارا اتومات",
+   "price": 420000000,
+   "agency": 0,
+   "cat": "ایران‌خودرو",
+   "source": "vista.ir",
+   "url": "https://vista.ir/t/3/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%E2%80%8C+%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+   "reportDate": "2026-12-13",
+   "kind": "scraped"
+  },
+  {
+   "name": "و دنا پلاس اتوماتیک به قیمت",
+   "price": 4325000000,
+   "agency": 0,
+   "cat": "ایران‌خودرو",
+   "source": "namnak.com",
+   "url": "https://namnak.com/car-prices-22-azar-1405.p126475",
+   "reportDate": "2026-12-13",
+   "kind": "scraped"
+  },
+  {
+   "name": "ثبت شد. دنا پلاس اتوماتیک هم با قیمت",
+   "price": 4370000000,
+   "agency": 0,
+   "cat": "ایران‌خودرو",
+   "source": "qudsonline.ir",
+   "url": "https://www.qudsonline.ir/news/1179953/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%BE%DA%98%D9%88-%DB%B2%DB%B0%DB%B7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
    "reportDate": "2026-12-12",
    "kind": "scraped"
   },
   {
-   "name": "هایما 8 اس ( 8S )",
-   "price": 8070000000,
-   "agency": 4941000000,
+   "name": "و پژو 207 دنده‌ای پانوراما",
+   "price": 3490000000,
+   "agency": 0,
    "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
+   "source": "qudsonline.ir",
+   "url": "https://www.qudsonline.ir/news/1179953/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%BE%DA%98%D9%88-%DB%B2%DB%B0%DB%B7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
    "reportDate": "2026-12-12",
    "kind": "scraped"
   },
   {
-   "name": "هایما 7X",
-   "price": 7015000000,
-   "agency": 5594000000,
+   "name": "و تارا دستی V1 با نرخ",
+   "price": 3180000000,
+   "agency": 0,
    "cat": "ایران‌خودرو",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
+   "source": "qudsonline.ir",
+   "url": "https://www.qudsonline.ir/news/1179953/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%BE%DA%98%D9%88-%DB%B2%DB%B0%DB%B7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
    "reportDate": "2026-12-12",
+   "kind": "scraped"
+  },
+  {
+   "name": "معامله شدند. تارا اتوماتیک V4 نیز",
+   "price": 4210000000,
+   "agency": 0,
+   "cat": "ایران‌خودرو",
+   "source": "qudsonline.ir",
+   "url": "https://www.qudsonline.ir/news/1179953/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%BE%DA%98%D9%88-%DB%B2%DB%B0%DB%B7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
+   "reportDate": "2026-12-12",
+   "kind": "scraped"
+  },
+  {
+   "name": "و تارا اتوماتیک توربو",
+   "price": 4600000000,
+   "agency": 0,
+   "cat": "ایران‌خودرو",
+   "source": "qudsonline.ir",
+   "url": "https://www.qudsonline.ir/news/1179953/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%BE%DA%98%D9%88-%DB%B2%DB%B0%DB%B7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
+   "reportDate": "2026-12-12",
+   "kind": "scraped"
+  },
+  {
+   "name": "رسید. رسپکت مشکی نیز با قیمت",
+   "price": 6080000000,
+   "agency": 0,
+   "cat": "بهمن موتور",
+   "source": "namnak.com",
+   "url": "https://namnak.com/car-prices-22-azar-1405.p126475",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
@@ -256,9 +96,39 @@
    "price": 3330000000,
    "agency": 1459000000,
    "cat": "سایر",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
+   "kind": "scraped"
+  },
+  {
+   "name": "ی به",
+   "price": 3190000000,
+   "agency": 0,
+   "cat": "سایر",
+   "source": "namnak.com",
+   "url": "https://namnak.com/car-prices-22-azar-1405.p126475",
+   "reportDate": "2026-12-13",
+   "kind": "scraped"
+  },
+  {
+   "name": "و لوکانو L7 با قیمت",
+   "price": 10040000000,
+   "agency": 0,
+   "cat": "سایر",
+   "source": "namnak.com",
+   "url": "https://namnak.com/car-prices-22-azar-1405.p126475",
+   "reportDate": "2026-12-13",
+   "kind": "scraped"
+  },
+  {
+   "name": "ارزان شد و",
+   "price": 4358000000,
+   "agency": 0,
+   "cat": "سایر",
+   "source": "vista.ir",
+   "url": "https://vista.ir/t/3/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%E2%80%8C+%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
@@ -266,8 +136,8 @@
    "price": 470000000,
    "agency": 0,
    "cat": "سایر",
-   "source": "tejaratnews.com",
-   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b1-%d8%a2%d8%b0%d8%b1-%db%b1%db%b4%db%b0%db%b5-%d8%b1%db%8c%d8%b2%d8%b4",
+   "source": "ettelaat.com",
+   "url": "https://www.ettelaat.com/news/183182/%DA%A9%D8%A7%D9%87%D8%B4-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1",
    "reportDate": "2026-12-12",
    "kind": "scraped"
   },
@@ -276,8 +146,8 @@
    "price": 370000000,
    "agency": 0,
    "cat": "سایر",
-   "source": "tejaratnews.com",
-   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b1-%d8%a2%d8%b0%d8%b1-%db%b1%db%b4%db%b0%db%b5-%d8%b1%db%8c%d8%b2%d8%b4",
+   "source": "ettelaat.com",
+   "url": "https://www.ettelaat.com/news/183182/%DA%A9%D8%A7%D9%87%D8%B4-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1",
    "reportDate": "2026-12-12",
    "kind": "scraped"
   },
@@ -286,8 +156,8 @@
    "price": 400000000,
    "agency": 0,
    "cat": "سایر",
-   "source": "tejaratnews.com",
-   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b1-%d8%a2%d8%b0%d8%b1-%db%b1%db%b4%db%b0%db%b5-%d8%b1%db%8c%d8%b2%d8%b4",
+   "source": "ettelaat.com",
+   "url": "https://www.ettelaat.com/news/183182/%DA%A9%D8%A7%D9%87%D8%B4-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1",
    "reportDate": "2026-12-12",
    "kind": "scraped"
   },
@@ -296,8 +166,8 @@
    "price": 970000000,
    "agency": 0,
    "cat": "سایر",
-   "source": "tejaratnews.com",
-   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b1-%d8%a2%d8%b0%d8%b1-%db%b1%db%b4%db%b0%db%b5-%d8%b1%db%8c%d8%b2%d8%b4",
+   "source": "ettelaat.com",
+   "url": "https://www.ettelaat.com/news/183182/%DA%A9%D8%A7%D9%87%D8%B4-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1",
    "reportDate": "2026-12-12",
    "kind": "scraped"
   },
@@ -306,8 +176,8 @@
    "price": 400000000,
    "agency": 0,
    "cat": "سایر",
-   "source": "tejaratnews.com",
-   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b1-%d8%a2%d8%b0%d8%b1-%db%b1%db%b4%db%b0%db%b5-%d8%b1%db%8c%d8%b2%d8%b4",
+   "source": "ettelaat.com",
+   "url": "https://www.ettelaat.com/news/183182/%DA%A9%D8%A7%D9%87%D8%B4-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1",
    "reportDate": "2026-12-12",
    "kind": "scraped"
   },
@@ -316,8 +186,18 @@
    "price": 280000000,
    "agency": 0,
    "cat": "سایر",
-   "source": "tejaratnews.com",
-   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b1-%d8%a2%d8%b0%d8%b1-%db%b1%db%b4%db%b0%db%b5-%d8%b1%db%8c%d8%b2%d8%b4",
+   "source": "ettelaat.com",
+   "url": "https://www.ettelaat.com/news/183182/%DA%A9%D8%A7%D9%87%D8%B4-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1",
+   "reportDate": "2026-12-12",
+   "kind": "scraped"
+  },
+  {
+   "name": "ی چطور ماشین",
+   "price": 5000000000,
+   "agency": 0,
+   "cat": "سایر",
+   "source": "ettelaat.com",
+   "url": "https://www.ettelaat.com/news/183182/%DA%A9%D8%A7%D9%87%D8%B4-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1",
    "reportDate": "2026-12-12",
    "kind": "scraped"
   },
@@ -326,9 +206,9 @@
    "price": 2180000000,
    "agency": 1031400000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
@@ -336,19 +216,19 @@
    "price": 2852000000,
    "agency": 0,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "اطلس S",
-   "price": 2115000000,
+   "price": 2095000000,
    "agency": 1544000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
@@ -356,169 +236,169 @@
    "price": 2325000000,
    "agency": 1658000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "اطلس G",
-   "price": 2500000000,
+   "price": 2490000000,
    "agency": 1688000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "ساینا S",
-   "price": 2027000000,
+   "price": 1995000000,
    "agency": 1559000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "ساینا دوگانه سوز",
-   "price": 2430000000,
+   "price": 2425000000,
    "agency": 1603000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "کوییک RS",
-   "price": 2006000000,
+   "price": 1980000000,
    "agency": 1045000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "کوییک S",
-   "price": 1970000000,
+   "price": 1950000000,
    "agency": 1527000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "کوییک GX",
-   "price": 2010000000,
+   "price": 1980000000,
    "agency": 1537000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "کوییک GXR (رینگ فولادی)",
-   "price": 2040000000,
+   "price": 2020000000,
    "agency": 0,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "کوییک GXR",
-   "price": 2080000000,
+   "price": 2060000000,
    "agency": 0,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "شاهین GL",
-   "price": 3140000000,
+   "price": 2990000000,
    "agency": 2265000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "شاهین G (سانروف)",
-   "price": 3510000000,
+   "price": 3490000000,
    "agency": 2289000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "شاهین اتوماتیک G",
-   "price": 3650000000,
+   "price": 3600000000,
    "agency": 2566000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "شاهین اتوماتیک پلاس",
-   "price": 4550000000,
+   "price": 4358000000,
    "agency": 2702000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "سایپا 151 GX",
-   "price": 1765000000,
+   "price": 1776000000,
    "agency": 1410000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "سایپا 151 GX (پاششی)",
-   "price": 1780000000,
+   "price": 1795000000,
    "agency": 1440000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "زامیاد اکستند EX",
-   "price": 2810000000,
+   "price": 2850000000,
    "agency": 2500000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "زامیاد اکستند EX (دوگانه‌سوز)",
-   "price": 2935000000,
+   "price": 2903000000,
    "agency": 2690000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
@@ -526,33 +406,89 @@
    "price": 4900000000,
    "agency": 1552900000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "چانگان CS35 (مونتاژ)",
-   "price": 7150000000,
+   "price": 7000000000,
    "agency": 3304000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   },
   {
    "name": "چانگان CS55 (مونتاژ)",
-   "price": 8710000000,
+   "price": 8670000000,
    "agency": 3792000000,
    "cat": "سایپا",
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
-   "reportDate": "2026-12-12",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
+   "kind": "scraped"
+  },
+  {
+   "name": "چانگان CS55",
+   "price": 9250000000,
+   "agency": 5819000000,
+   "cat": "سایپا",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
+   "kind": "scraped"
+  },
+  {
+   "name": "سیتروئن C3-XR",
+   "price": 5610000000,
+   "agency": 3389300000,
+   "cat": "سایپا",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
+   "reportDate": "2026-12-13",
+   "kind": "scraped"
+  },
+  {
+   "name": "و تیگو 7 دو دیفرانسیل به قیمت",
+   "price": 9250000000,
+   "agency": 0,
+   "cat": "مدیران خودرو",
+   "source": "namnak.com",
+   "url": "https://namnak.com/car-prices-22-azar-1405.p126475",
+   "reportDate": "2026-12-13",
+   "kind": "scraped"
+  },
+  {
+   "name": "عرضه می‌شوند. قیمت تیگو 8 مشکی نیز به",
+   "price": 12380000000,
+   "agency": 0,
+   "cat": "مدیران خودرو",
+   "source": "namnak.com",
+   "url": "https://namnak.com/car-prices-22-azar-1405.p126475",
+   "reportDate": "2026-12-13",
    "kind": "scraped"
   }
  ],
  "log": [
+  {
+   "source": "namnak.com",
+   "url": "https://namnak.com/car-prices-22-azar-1405.p126475",
+   "status": "ok",
+   "count": 8,
+   "date": "2026-12-13",
+   "title": "قیمت محصولات ایران خودرو، سایپا و خودروهای وارداتی امروز ۲۲ آذر ۱۴۰۵"
+  },
+  {
+   "source": "snn.ir",
+   "url": "https://snn.ir/fa/news/1504923/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-22-%D8%A2%D8%B0%D8%B1-1405-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%86%D8%B1%D8%AE-%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87-%D9%88-%D8%B9%D9%82%D8%A8-%D9%86%D8%B4%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
+   "status": "error",
+   "count": 0,
+   "date": "2026-12-13",
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
   {
    "source": "tejaratnews.com",
    "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b1-%d8%a2%d8%b0%d8%b1-%db%b1%db%b4%db%b0%db%b5-%d8%b1%db%8c%d8%b2%d8%b4",
@@ -560,6 +496,15 @@
    "count": 6,
    "date": "2026-12-12",
    "title": "قیمت خودرو امروز شنبه ۲۱ آذر ۱۴۰۵ / ریزش قیمت خودرو اوج گرفت؛ کاهش سنگ"
+  },
+  {
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-%d8%a2%d8%b0%d8%b1-%db%b1%db%b4%db%b0%db%b5-%d8%b9%d9%82",
+   "status": "error",
+   "count": 3,
+   "date": "2026-12-13",
+   "title": "قیمت خودرو امروز یکشنبه ۲۲ آذر ۱۴۰۵ / عقب‌نشینی میلیونی خودروهای داخلی",
+   "error": "جدول قیمت کافی پیدا نشد"
   },
   {
    "source": "khabaronline.ir",
@@ -570,52 +515,28 @@
    "title": "قیمت خودرو امروز ۱۹ آذر ۱۴۰۵/ ریزش قیمت خودرو کلید خورد؛ دنا ۴ میلیارد"
   },
   {
-   "source": "rokna.net",
-   "url": "https://www.rokna.net/بخش-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-65/1273732-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A2%D8%B0%D8%B1-%D8%AC%D8%AF%D9%88%D9%84",
+   "source": "vananews.com",
+   "url": "https://vananews.com/fa/news/672343/فروش-فوری-ایران-خودرو-ویژه-خودروهای-فرسوده-از-امروز-22-آذر-1405-جدول-قیمت-14-خودرو-و-شرایط-واریز-وجه",
    "status": "error",
    "count": 0,
-   "date": "2026-12-12",
-   "error": "'ascii' codec can't encode characters in position 5-7: ordinal not in range(128)"
-  },
-  {
-   "source": "snn.ir",
-   "url": "https://snn.ir/fa/news/1504662/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-21-%D8%A2%D8%B0%D8%B1-1405-%D9%81%D8%A7%D8%B5%D9%84%D9%87-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%88-%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D8%AF%D8%A7%D8%B1%D8%AF",
-   "status": "error",
-   "count": 0,
-   "date": "2026-12-12",
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-  },
-  {
-   "source": "rokna.net",
-   "url": "https://www.rokna.net/بخش-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-65/1273590-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%A7%D8%B1%D8%B2%D8%A7%D9%86-%D8%AA%D8%B1%DB%8C%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%DA%86%D9%86%D8%AF-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%B4%D8%AF%D9%86%D8%AF",
-   "status": "error",
-   "count": 0,
-   "date": "2026-12-12",
-   "error": "'ascii' codec can't encode characters in position 5-7: ordinal not in range(128)"
+   "date": "2026-12-13",
+   "error": "'ascii' codec can't encode characters in position 20-23: ordinal not in range(128)"
   },
   {
    "source": "qudsonline.ir",
-   "url": "https://www.qudsonline.ir/news/1179953/قیمت-محصولات-ایران-خودرو-امروز-شنبه-۲۱-آذر-۱۴۰۵-پژو-۲۰۷-در-بازار",
-   "status": "error",
-   "count": 0,
+   "url": "https://www.qudsonline.ir/news/1179953/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%BE%DA%98%D9%88-%DB%B2%DB%B0%DB%B7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
+   "status": "ok",
+   "count": 9,
    "date": "2026-12-12",
-   "error": "'ascii' codec can't encode characters in position 18-21: ordinal not in range(128)"
+   "title": "قیمت محصولات ایران خودرو امروز شنبه ۲۱ آذر ۱۴۰۵/ پژو ۲۰۷ در بازار چند "
   },
   {
-   "source": "ettelaat.com",
-   "url": "https://www.ettelaat.com/news/183017/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AC%D9%85%D8%B9%D9%87-%DB%B2%DB%B0-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AC%D8%AF%D9%88%D9%84",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-2",
    "status": "ok",
-   "count": 27,
-   "date": "2026-12-11",
-   "title": "تغییر شدید قیمت خودروهای ایران خودرو امروز جمعه ۲۰ آذر ۱۴۰۵ +جدول"
-  },
-  {
-   "source": "qudsonline.ir",
-   "url": "https://www.qudsonline.ir/news/1179776/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4%DB%8C",
-   "status": "ok",
-   "count": 16,
-   "date": "2026-12-10",
-   "title": "قیمت محصولات سایپا امروز پنجشنبه ۱۹ آذر ۱۴۰۵/ خودرو امروز افزایشی است "
+   "count": 26,
+   "date": "2026-12-13",
+   "title": "قیمت خودرو‌های سایپا امروز یکشنبه ۲۲ آذر ۱۴۰۵ + جدول"
   },
   {
    "source": "ettelaat.com",
@@ -634,21 +555,29 @@
    "title": "آخرین قیمت محصولات ایران‌خودرو و سایپا امروز ۱۹ آذر ۱۴۰۵؛ شوک پیش‌فروش"
   },
   {
-   "source": "ettelaat.com",
-   "url": "https://www.ettelaat.com/news/183349/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%AA%D9%86%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B2-%D8%A2%D8%B0%D8%B1",
-   "status": "error",
-   "count": 3,
+   "source": "vista.ir",
+   "url": "https://vista.ir/t/3/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%E2%80%8C+%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+   "status": "ok",
+   "count": 5,
    "date": "2026-12-13",
-   "title": "تغییر تند قیمت محصولات ایران‌خودرو و سایپا امروز یکشنبه ۲۲ آذر ۱۴۰۵ +ج",
-   "error": "جدول قیمت کافی پیدا نشد"
+   "title": "قیمت خودرو‌های سایپا و ایران خودرو امروز یکشنبه ۲۲ آذر ۱۴۰۵ + جدول"
+  },
+  {
+   "source": "mardomsalari.ir",
+   "url": "https://www.mardomsalari.ir/news/292590/قیمت-محصولات-ایران-خودرو-سایپا-امروز-۲۲-آذرماه-۱۴۰۵-سقوط-خودروهای-پرفروش-بازار-آزاد-جدول",
+   "status": "error",
+   "count": 0,
+   "date": "2026-12-13",
+   "error": "'ascii' codec can't encode characters in position 17-20: ordinal not in range(128)"
   },
   {
    "source": "ettelaat.com",
-   "url": "https://www.ettelaat.com/news/183182/%DA%A9%D8%A7%D9%87%D8%B4-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1",
-   "status": "ok",
-   "count": 6,
-   "date": "2026-12-12",
-   "title": "کاهش شدید قیمت محصولات ایران‌خودرو و سایپا امروز شنبه ۲۱ آذر ۱۴۰۵ +جدو"
+   "url": "https://www.ettelaat.com/news/183349/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%AA%D9%86%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B2-%D8%A2%D8%B0%D8%B1",
+   "status": "error",
+   "count": 4,
+   "date": "2026-12-13",
+   "title": "تغییر تند قیمت محصولات ایران‌خودرو و سایپا امروز یکشنبه ۲۲ آذر ۱۴۰۵ +ج",
+   "error": "جدول قیمت کافی پیدا نشد"
   },
   {
    "source": "qudsonline.ir",
@@ -657,6 +586,23 @@
    "count": 14,
    "date": "2026-12-10",
    "title": "قیمت محصولات ایران خودرو امروز پنجشنبه ۱۹ آذر ۱۴۰۵/ کاهش ۶۵ میلیونی دن"
+  },
+  {
+   "source": "sarmayevabourse.ir",
+   "url": "https://sarmayevabourse.ir/30177/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b2-%d8%a2%d8%b0%d8%b1-%db%b1%db%b4%db%b0%db%b5-%d8%a7%d9%81%d8%aa",
+   "status": "error",
+   "count": 3,
+   "date": "2026-12-13",
+   "title": "قیمت خودرو امروز یکشنبه ۲۲ آذر ۱۴۰۵/ افت قیمت خودروهای داخلی و مونتاژی",
+   "error": "جدول قیمت کافی پیدا نشد"
+  },
+  {
+   "source": "kebnanews.ir",
+   "url": "https://www.kebnanews.ir/report/518630/قیمت-خودروهای-داخلی-امروز-یکشنبه-۲۲-آذر-۱۴۰۵",
+   "status": "error",
+   "count": 0,
+   "date": "2026-12-13",
+   "error": "'ascii' codec can't encode characters in position 19-22: ordinal not in range(128)"
   },
   {
    "source": "hamrah-mechanic.com",
@@ -677,12 +623,20 @@
    "error": "جدول قیمت کافی پیدا نشد"
   },
   {
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2313526/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%D8%B1%D9%85%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87",
+   "source": "ettelaat.com",
+   "url": "https://www.ettelaat.com/news/183182/%DA%A9%D8%A7%D9%87%D8%B4-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1",
    "status": "ok",
-   "count": 49,
+   "count": 7,
    "date": "2026-12-12",
-   "title": "قیمت خودرو امروز ۲۱ آذرماه ۱۴۰۵/ ترمز افزایش قیمت خودرو کشیده شد؛ دنا "
+   "title": "کاهش شدید قیمت محصولات ایران‌خودرو و سایپا امروز شنبه ۲۱ آذر ۱۴۰۵ +جدو"
+  },
+  {
+   "source": "rokna.net",
+   "url": "https://www.rokna.net/بخش-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-65/1273732-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A2%D8%B0%D8%B1-%D8%AC%D8%AF%D9%88%D9%84",
+   "status": "error",
+   "count": 0,
+   "date": "2026-12-12",
+   "error": "'ascii' codec can't encode characters in position 5-7: ordinal not in range(128)"
   }
  ]
 }
