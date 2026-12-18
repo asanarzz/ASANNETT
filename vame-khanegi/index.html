@@ -310,6 +310,40 @@
     font-size: 12px;
     color: #9ca3af;
   }
+  .group-badge {
+    display: none;
+    background: #e0e7ff;
+    color: #3730a3;
+    border-radius: 999px;
+    padding: 4px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    margin: 0 auto 12px;
+    width: fit-content;
+    max-width: 90%;
+    text-align: center;
+  }
+  #groupSelect {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 7px 10px;
+    border: 1px solid #c7d2fe;
+    border-radius: 8px;
+    background: #fff;
+    color: #3730a3;
+    max-width: 200px;
+  }
+  .group-btn {
+    background: #f3f4f6;
+    color: #374151;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-family: inherit;
+    cursor: pointer;
+  }
 </style>
 </head>
 <body>
@@ -344,6 +378,14 @@
   <span id="autoBackupUnsupportedNote" style="display:none; width:100%; text-align:center; font-size:12px; color:#9ca3af;">
     پشتیبان خودکار در پوشه فقط روی Chrome (نسخه‌های جدید) کار می‌کند؛ روی این مرورگر در دسترس نیست.
   </span>
+</div>
+
+<div id="groupBar" style="width:100%; max-width:720px; margin:0 auto 12px; display:flex; align-items:center; justify-content:center; gap:8px; flex-wrap:wrap;">
+  <span style="font-size:13px; color:#6b7280; font-weight:600;">گروه وام:</span>
+  <select id="groupSelect"></select>
+  <button id="groupAddBtn" type="button" class="group-btn">+ گروه جدید</button>
+  <button id="groupRenameBtn" type="button" class="group-btn">✏️ تغییر اسم</button>
+  <button id="groupDeleteBtn" type="button" class="group-btn">🗑 حذف</button>
 </div>
 
 <div id="tabBar" style="width:100%; max-width:720px; margin:0 auto 16px; display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
@@ -417,6 +459,7 @@
 <div id="captureArea" style="width:100%; display:flex; flex-direction:column; align-items:center;">
 
 <h1>جدول اقساط وام خانگی</h1>
+<div class="group-badge"></div>
 
 <div class="summary">
   <div>جمع کل: <b id="totalAmount">۱ میلیارد تومان</b></div>
@@ -487,6 +530,7 @@
 <div id="installmentsPanel" style="width:100%; flex-direction:column; align-items:center;">
 
   <h1>وضعیت اقساط پرداختی هر نفر</h1>
+  <div class="group-badge"></div>
 
   <table id="paymentsTable">
     <thead>
@@ -517,6 +561,18 @@
       box-shadow:0 1px 4px rgba(0,0,0,0.15);">
     📤 اشتراک‌گذاری
   </button>
+</div>
+
+<div id="groupDialog" style="display:none; position:fixed; inset:0; background:rgba(15,23,42,0.55); z-index:1200; padding:16px; box-sizing:border-box; overflow-y:auto;">
+  <div style="max-width:380px; margin:12vh auto 0; background:#fff; border-radius:14px; padding:18px 16px 16px; box-shadow:0 8px 30px rgba(0,0,0,0.3);">
+    <h2 id="groupDialogTitle" style="font-size:16px; color:#1f2937; margin:0 0 8px;"></h2>
+    <p id="groupDialogMessage" style="font-size:13.5px; color:#4b5563; line-height:1.9; margin:0 0 10px;"></p>
+    <input id="groupDialogInput" type="text" maxlength="30" style="margin-bottom:12px;">
+    <div style="display:flex; gap:8px; justify-content:center;">
+      <button id="groupDialogOk" type="button" style="background:#2563eb; color:#fff; border:none; border-radius:8px; padding:9px 22px; font-size:14px; font-family:inherit; cursor:pointer;">تأیید</button>
+      <button id="groupDialogCancel" type="button" style="background:#f3f4f6; color:#374151; border:1px solid #d1d5db; border-radius:8px; padding:9px 22px; font-size:14px; font-family:inherit; cursor:pointer;">انصراف</button>
+    </div>
+  </div>
 </div>
 
 <!-- ===================== راهنما ===================== -->
@@ -599,6 +655,15 @@
         اگر «ارسال همه» فقط یکی را فرستاد، از دکمه‌های زیر هر عکس را تک‌تک بفرستید.</span></li>
     </ol>
 
+    <h2 style="font-size:16.5px; color:#2563eb; margin-top:26px;">📂 گروه‌های وام (چند وام جدا)</h2>
+    <p style="font-size:14.5px; line-height:2; color:#374151;">
+      بالای صفحه، کنار «گروه وام»، می‌تونید چند گروه جدا بسازید؛ مثلاً یکی برای وام خانواده و یکی برای وام همکارها.
+      هر گروه افراد، قسط، نرخ سود، ماه‌ها، اقساط پرداخت‌شده و قرعه‌کشی مخصوص خودش رو داره و با گروه‌های دیگه قاطی نمی‌شه.
+      با دکمه‌ی «+ گروه جدید» گروه می‌سازید، با لیست کشویی بین گروه‌ها جابه‌جا می‌شید، و با «تغییر اسم» و «حذف» اسمشون رو عوض می‌کنید یا پاکشون می‌کنید.
+      وقتی بیشتر از یه گروه داشته باشید، اسم گروه توی عکس‌های دانلود و اشتراک‌گذاری هم نوشته می‌شه.
+      <br><span style="color:#b45309;">⚠️ حذف یه گروه، همه‌ی اطلاعاتش رو پاک می‌کنه و برگشت نداره. پشتیبان‌گیری و ذخیره‌ی گوگل هم همه‌ی گروه‌ها رو با هم نگه می‌دارن.</span>
+    </p>
+
     <h2 style="font-size:16.5px; color:#2563eb; margin-top:26px;">🎲 تب «قرعه‌کشی» چیه؟</h2>
     <p style="font-size:14.5px; line-height:2; color:#374151;">
       کار رو از این تب شروع کنید: اول اسم افراد رو توی «افراد شرکت‌کننده» بنویسید. بعد یکی از دو روش قرعه‌کشی رو بزنید
@@ -645,7 +710,7 @@
       <li>اگه اشتباهی یه ردیف رو حذف کردید، متأسفانه راه برگردوندنش نیست — پس قبل از زدن «×» مطمئن بشید.</li>
     </ul>
 
-    <p style="text-align:center; font-size:11px; color:#9ca3af; margin-top:24px;">نسخه‌ی صفحه: 2026-11-01-h</p>
+    <p style="text-align:center; font-size:11px; color:#9ca3af; margin-top:24px;">نسخه‌ی صفحه: 2026-12-17-a</p>
 
     <div style="text-align:center; margin-top:8px;">
       <button id="helpCloseBtn2" type="button" style="
@@ -1596,6 +1661,236 @@
     renderLotteryOnce();
   }
 
+  // ---------------------------------------------------------------
+  // Several separate loan groups. Each group has its own people, installment,
+  // interest, months, payments and lottery. The page always shows ONE group
+  // (the active one); the others are kept as saved data until selected.
+  // ---------------------------------------------------------------
+  const MAX_GROUPS = 20;
+  let groupStore = { groups: [{ id: 1, name: 'گروه ۱', data: null }], activeId: 1, nextId: 2 };
+
+  const groupSelect = document.getElementById('groupSelect');
+  const groupAddBtn = document.getElementById('groupAddBtn');
+  const groupRenameBtn = document.getElementById('groupRenameBtn');
+  const groupDeleteBtn = document.getElementById('groupDeleteBtn');
+  const groupDialog = document.getElementById('groupDialog');
+  const groupDialogTitle = document.getElementById('groupDialogTitle');
+  const groupDialogMessage = document.getElementById('groupDialogMessage');
+  const groupDialogInput = document.getElementById('groupDialogInput');
+  const groupDialogOk = document.getElementById('groupDialogOk');
+  const groupDialogCancel = document.getElementById('groupDialogCancel');
+  let groupDialogHandler = null;
+
+  function defaultGroupData() {
+    return {
+      installment: '2.500.000',
+      mode: 'interest',
+      interestRate: '18',
+      roundAmounts: false,
+      nextRowId: 0,
+      lotteryDrawnOrder: [],
+      lotteryOnceOrder: [],
+      rows: []
+    };
+  }
+
+  // Fill in anything an older/partial save doesn't have, so a group never
+  // inherits leftovers from the previously shown group.
+  function normalizeGroupData(data) {
+    return Object.assign(defaultGroupData(), data || {});
+  }
+
+  function currentGroupObj() {
+    return groupStore.groups.find((g) => g.id === groupStore.activeId) || groupStore.groups[0];
+  }
+
+  // Everything that gets saved (browser, Google Drive, backup file).
+  // The active group's data is also copied to the top level, in the old
+  // single-group layout, so an older copy of the page that opens this save
+  // still shows the active group instead of an empty table.
+  function buildFullState() {
+    const active = currentGroupObj();
+    active.data = buildState();
+    return Object.assign({}, active.data, {
+      version: 2,
+      savedAt: Date.now(),
+      activeGroupId: groupStore.activeId,
+      nextGroupId: groupStore.nextId,
+      groups: groupStore.groups.map((g) => ({ id: g.id, name: g.name, data: g.data }))
+    });
+  }
+
+  // Accepts the new layout (with groups) or the old single-group one.
+  function loadFullState(obj) {
+    let groups = [];
+    let activeId = 1;
+    let nextId = 2;
+
+    if (obj && Array.isArray(obj.groups)) {
+      groups = obj.groups
+        .filter((g) => g && typeof g.id === 'number')
+        .map((g) => ({
+          id: g.id,
+          name: String(g.name || ('گروه ' + toPersianDigits(g.id))).slice(0, 30),
+          data: g.data && typeof g.data === 'object' ? g.data : null
+        }));
+    }
+
+    if (groups.length > 0) {
+      activeId = groups.some((g) => g.id === obj.activeGroupId) ? obj.activeGroupId : groups[0].id;
+      const maxId = groups.reduce((m, g) => Math.max(m, g.id), 0);
+      nextId = Math.max(typeof obj.nextGroupId === 'number' ? obj.nextGroupId : 0, maxId + 1);
+    } else {
+      // old single-group save (or nothing saved yet)
+      groups = [{ id: 1, name: 'گروه ۱', data: (obj && Array.isArray(obj.rows)) ? obj : null }];
+    }
+
+    groupStore = { groups: groups, activeId: activeId, nextId: nextId };
+    loadStateIntoUI(normalizeGroupData(currentGroupObj().data));
+    renderGroupBar();
+  }
+
+  function renderGroupBar() {
+    groupSelect.innerHTML = '';
+    groupStore.groups.forEach((g) => {
+      const opt = document.createElement('option');
+      opt.value = String(g.id);
+      opt.textContent = g.name;
+      groupSelect.appendChild(opt);
+    });
+    groupSelect.value = String(groupStore.activeId);
+
+    const several = groupStore.groups.length > 1;
+    document.querySelectorAll('.group-badge').forEach((el) => {
+      el.style.display = several ? 'block' : 'none';
+      el.textContent = 'گروه: ' + currentGroupObj().name;
+    });
+    groupDeleteBtn.style.opacity = several ? '1' : '0.5';
+    groupAddBtn.style.opacity = groupStore.groups.length >= MAX_GROUPS ? '0.5' : '1';
+  }
+
+  function clearLotteryDisplays() {
+    lotterySpinDisplay.textContent = '';
+    lotteryMonthlySpinDisplay.textContent = '';
+  }
+
+  function switchToGroup(id) {
+    if (id === groupStore.activeId) return;
+    if (!groupStore.groups.some((g) => g.id === id)) { renderGroupBar(); return; }
+    if (lotterySpinning) {
+      alert('صبر کنید تا قرعه‌کشی تموم بشه، بعد گروه رو عوض کنید.');
+      renderGroupBar();
+      return;
+    }
+    currentGroupObj().data = buildState();
+    groupStore.activeId = id;
+    clearLotteryDisplays();
+    loadStateIntoUI(normalizeGroupData(currentGroupObj().data));
+    renderGroupBar();
+    scheduleSave();
+  }
+
+  function addGroup(name) {
+    currentGroupObj().data = buildState();
+    const id = groupStore.nextId++;
+    groupStore.groups.push({ id: id, name: name, data: null });
+    groupStore.activeId = id;
+    clearLotteryDisplays();
+    loadStateIntoUI(defaultGroupData());
+    renderGroupBar();
+    scheduleSave();
+  }
+
+  function renameGroup(name) {
+    currentGroupObj().name = name;
+    renderGroupBar();
+    scheduleSave();
+  }
+
+  function deleteActiveGroup() {
+    const idx = groupStore.groups.findIndex((g) => g.id === groupStore.activeId);
+    if (idx === -1 || groupStore.groups.length <= 1) return;
+    groupStore.groups.splice(idx, 1);
+    const next = groupStore.groups[Math.min(idx, groupStore.groups.length - 1)];
+    groupStore.activeId = next.id;
+    clearLotteryDisplays();
+    loadStateIntoUI(normalizeGroupData(next.data));
+    renderGroupBar();
+    scheduleSave();
+  }
+
+  // small built-in dialog (the browser's own prompt/confirm boxes don't work in every app)
+  function openGroupDialog(opts) {
+    groupDialogTitle.textContent = opts.title;
+    groupDialogMessage.textContent = opts.message || '';
+    groupDialogMessage.style.display = opts.message ? 'block' : 'none';
+    groupDialogInput.style.display = opts.withInput ? 'block' : 'none';
+    groupDialogInput.value = opts.initialValue || '';
+    groupDialogOk.textContent = opts.okText || 'تأیید';
+    groupDialogOk.style.background = opts.danger ? '#dc2626' : '#2563eb';
+    groupDialogHandler = opts.onOk;
+    groupDialog.style.display = 'block';
+    if (opts.withInput) setTimeout(() => { groupDialogInput.focus(); groupDialogInput.select(); }, 50);
+  }
+
+  function closeGroupDialog() {
+    groupDialog.style.display = 'none';
+    groupDialogHandler = null;
+  }
+
+  groupDialogOk.addEventListener('click', () => {
+    const handler = groupDialogHandler;
+    const value = groupDialogInput.value;
+    closeGroupDialog();
+    if (handler) handler(value);
+  });
+  groupDialogCancel.addEventListener('click', closeGroupDialog);
+  groupDialog.addEventListener('click', (e) => { if (e.target === groupDialog) closeGroupDialog(); });
+  groupDialogInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') groupDialogOk.click(); });
+
+  groupSelect.addEventListener('change', () => switchToGroup(Number(groupSelect.value)));
+
+  groupAddBtn.addEventListener('click', () => {
+    if (lotterySpinning) { alert('صبر کنید تا قرعه‌کشی تموم بشه.'); return; }
+    if (groupStore.groups.length >= MAX_GROUPS) {
+      alert('حداکثر ' + toPersianDigits(MAX_GROUPS) + ' گروه می‌تونید داشته باشید.');
+      return;
+    }
+    openGroupDialog({
+      title: 'گروه جدید',
+      message: 'یه اسم برای گروه وام جدید بنویسید. گروه جدید خالی شروع می‌شه و اطلاعات گروه‌های دیگه دست‌نخورده می‌مونه.',
+      withInput: true,
+      initialValue: 'گروه ' + toPersianDigits(groupStore.groups.length + 1),
+      okText: 'ساخت گروه',
+      onOk: (value) => addGroup(value.trim().slice(0, 30) || ('گروه ' + toPersianDigits(groupStore.nextId)))
+    });
+  });
+
+  groupRenameBtn.addEventListener('click', () => {
+    openGroupDialog({
+      title: 'تغییر اسم گروه',
+      withInput: true,
+      initialValue: currentGroupObj().name,
+      okText: 'ذخیره',
+      onOk: (value) => { const name = value.trim().slice(0, 30); if (name) renameGroup(name); }
+    });
+  });
+
+  groupDeleteBtn.addEventListener('click', () => {
+    if (groupStore.groups.length <= 1) {
+      alert('حداقل یک گروه باید بمونه.');
+      return;
+    }
+    if (lotterySpinning) { alert('صبر کنید تا قرعه‌کشی تموم بشه.'); return; }
+    openGroupDialog({
+      title: 'حذف گروه',
+      message: 'گروه «' + currentGroupObj().name + '» با همه‌ی اطلاعاتش حذف می‌شه و برگشت نداره. مطمئنید؟',
+      okText: 'بله، حذف شود',
+      danger: true,
+      onOk: deleteActiveGroup
+    });
+  });
+
   function setStorageStatus(kind) {
     if (kind === 'cloud-ok') {
       storageStatusEl.textContent = '✅ ذخیره‌سازی روی گوگل درایو شماست — با پاک شدن مرورگر یا گم‌شدن گوشی از بین نمی‌رود.';
@@ -1689,7 +1984,7 @@
   }
 
   async function doSave() {
-    const state = buildState();
+    const state = buildFullState();
     try { localStorage.setItem(LOCAL_FALLBACK_KEY, JSON.stringify(state)); } catch (e) {}
     writeAutoBackupFile();
 
@@ -1743,14 +2038,14 @@
         const remoteTs = (remoteState && remoteState.savedAt) || 0;
         if (remoteState && remoteTs >= localTs) {
           // The copy on Google Drive is the newer one.
-          loadStateIntoUI(remoteState);
+          loadFullState(remoteState);
           try { localStorage.setItem(LOCAL_FALLBACK_KEY, JSON.stringify(remoteState)); } catch (e) {}
         } else {
           // Changes made on this device since the last connection are newer.
-          await driveUpdateFile(driveFileId, buildState());
+          await driveUpdateFile(driveFileId, buildFullState());
         }
       } else {
-        driveFileId = await driveCreateFile(buildState());
+        driveFileId = await driveCreateFile(buildFullState());
       }
       setStorageStatus('cloud-ok');
     } catch (e) {
@@ -1814,7 +2109,7 @@
   function toPersianDigitsForFilename(n) { return n < 10 ? '0' + n : '' + n; }
 
   backupDownloadBtn.addEventListener('click', () => {
-    const state = buildState();
+    const state = buildFullState();
     const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const now = new Date();
@@ -1846,13 +2141,13 @@
         alert('این فایل قابل خواندن نیست. مطمئن شوید فایل درستی از «دانلود پشتیبان» انتخاب کرده‌اید.');
         return;
       }
-      if (!parsed || !Array.isArray(parsed.rows)) {
+      if (!parsed || !(Array.isArray(parsed.rows) || Array.isArray(parsed.groups))) {
         alert('این فایل، فایل پشتیبان معتبری برای این برنامه نیست.');
         return;
       }
       if (!confirm('اطلاعات فعلی روی صفحه با محتوای این فایل جایگزین می‌شود. مطمئنید؟')) return;
 
-      loadStateIntoUI(parsed);
+      loadFullState(parsed);
       scheduleSave();
       alert('بازیابی با موفقیت انجام شد.');
     };
@@ -1917,7 +2212,7 @@
       if (perm !== 'granted') return; // can't ask silently; needs a tap (handled by the button)
       const fileHandle = await autoBackupDirHandle.getFileHandle(AUTO_BACKUP_FILE_NAME, { create: true });
       const writable = await fileHandle.createWritable();
-      await writable.write(JSON.stringify(buildState(), null, 2));
+      await writable.write(JSON.stringify(buildFullState(), null, 2));
       await writable.close();
     } catch (e) {
       // Folder may have been moved/deleted — ignore quietly, manual backup still works.
@@ -1981,7 +2276,7 @@
       if (raw) localState = JSON.parse(raw);
     } catch (e) {}
 
-    loadStateIntoUI(localState || {});
+    loadFullState(localState || {});
     setStorageStatus('local-only');
 
     initGoogleAuth();
