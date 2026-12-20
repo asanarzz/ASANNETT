@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:05:11+00:00",
+ "updated": "2026-12-20T17:17:42+00:00",
  "items": [
   {
    "name": "وانت آریسان",
@@ -1002,6 +1002,23 @@
    "title": "قیمت خودرو امروز ۲۹ آذر ۱۴۰۵/ کاهش سنگین قیمت خودروهای پرفروش؛ شاهین ۷"
   },
   {
+   "source": "namnak.com",
+   "url": "https://namnak.com/car-prices-29-azar-1405.p126855",
+   "status": "error",
+   "count": 0,
+   "date": "2026-12-20",
+   "title": "قیمت خودرو امروز ۲۹ آذر ۱۴۰۵؛ جدول قیمت ایران خودرو و سایپا",
+   "error": "جدول قیمت کافی پیدا نشد"
+  },
+  {
+   "source": "khabaronline.ir",
+   "url": "https://www.khabaronline.ir/news/2315760/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B6-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D9%86%D8%A7%D9%BE%D9%84%D8%A7%D8%B3-%DB%B8%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%AF%DB%8C%DA%AF%D8%B1",
+   "status": "ok",
+   "count": 48,
+   "date": "2026-12-17",
+   "title": "قیمت خودرو امروز ۲۶ آذرماه ۱۴۰۵/ دناپلاس ۸۰ میلیون تومان دیگر گران شد "
+  },
+  {
    "source": "entekhab.ir",
    "url": "https://www.entekhab.ir/fa/news/953434/قیمت-خودرو-امروز-یکشنبه-29-آذر-1405",
    "status": "error",
@@ -1016,14 +1033,6 @@
    "count": 0,
    "date": "2026-12-19",
    "error": "'ascii' codec can't encode characters in position 5-7: ordinal not in range(128)"
-  },
-  {
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2315760/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B6-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D9%86%D8%A7%D9%BE%D9%84%D8%A7%D8%B3-%DB%B8%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%AF%DB%8C%DA%AF%D8%B1",
-   "status": "ok",
-   "count": 48,
-   "date": "2026-12-17",
-   "title": "قیمت خودرو امروز ۲۶ آذرماه ۱۴۰۵/ دناپلاس ۸۰ میلیون تومان دیگر گران شد "
   },
   {
    "source": "tala.ir",
@@ -1051,27 +1060,11 @@
   },
   {
    "source": "qudsonline.ir",
-   "url": "https://www.qudsonline.ir/news/1181292/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%DB%B2%DB%B0%DB%B7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
-   "status": "ok",
-   "count": 14,
-   "date": "2026-12-20",
-   "title": "قیمت محصولات ایران خودرو امروز یکشنبه ۲۹ آذر ۱۴۰۵/ ۲۰۷ در بازار چند قی"
-  },
-  {
-   "source": "qudsonline.ir",
    "url": "https://www.qudsonline.ir/news/1180871/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B6-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%DA%A9%D8%AF%D8%A7%D9%85-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7",
    "status": "ok",
    "count": 11,
    "date": "2026-12-17",
    "title": "قیمت محصولات ایران خودرو امروز پنجشنبه ۲۶ آذر ۱۴۰۵/ کدام خودروها بیشتر"
-  },
-  {
-   "source": "rokna.net",
-   "url": "https://www.rokna.net/بخش-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-65/1275225-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%87%D8%A7%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AC%D8%AF%D9%88%D9%84-%D9%82%DB%8C%D9%85%D8%AA-%D9%88-%D9%85%D8%AF%D9%84",
-   "status": "error",
-   "count": 0,
-   "date": "2026-12-18",
-   "error": "'ascii' codec can't encode characters in position 5-7: ordinal not in range(128)"
   },
   {
    "source": "qudsonline.ir",
@@ -1080,6 +1073,14 @@
    "count": 12,
    "date": "2026-12-19",
    "title": "قیمت محصولات سایپا امروز شنبه ۲۸ آذر ۱۴۰۵/ این خودروها بیشترین کاهش قی"
+  },
+  {
+   "source": "sarpoosh.com",
+   "url": "https://www.sarpoosh.com/car-news/car-market/car-market1405091224.html",
+   "status": "ok",
+   "count": 14,
+   "date": "2026-12-20",
+   "title": "قیمت خودرو امروز ۲۹ آذر ۱۴۰۵؛ افت ۲۱۰ میلیونی پژو ۲۰۷ اتوماتیک (+جدول)"
   },
   {
    "source": "nournews.ir",
@@ -1101,7 +1102,7 @@
    "source": "sarmayevabourse.ir",
    "url": "https://sarmayevabourse.ir/30845/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b2%db%b8-%d8%a2%d8%b0%d8%b1-%db%b1%db%b4%db%b0%db%b5-%d8%b1%db%8c%d8%b2%d8%b4",
    "status": "ok",
-   "count": 8,
+   "count": 6,
    "date": "2026-12-19",
    "title": "قیمت خودرو امروز شنبه ۲۸ آذر ۱۴۰۵/ ریزش سنگین قیمت پژو ۲۰۷ و فیدلیتی"
   },
@@ -1109,10 +1110,9 @@
    "source": "shahrekhabar.com",
    "url": "https://www.shahrekhabar.com/news/179775150055465",
    "status": "error",
-   "count": 1,
+   "count": 0,
    "date": "2026-12-20",
-   "title": "قیمت خودرو امروز ۲۹ آذر ۱۴۰۵؛ کاهش سنگین قیمت خودروهای پرفروش + جدول",
-   "error": "جدول قیمت کافی پیدا نشد"
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
   },
   {
    "source": "jahannews.com",
@@ -1131,12 +1131,12 @@
    "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
-   "source": "noandish.com",
-   "url": "https://noandish.com/fa/news/224798/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-29-%D8%A2%D8%B0%D8%B1-1405-%DA%A9%D9%88%DB%8C%DB%8C%DA%A9-%D8%AA%D8%A7%D8%B1%D8%A7-%D8%A7%D8%B7%D9%84%D8%B3-%D8%AF%D9%86%D8%A7-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-%D8%B3%D8%A7%DB%8C%D9%86%D8%A7-%D9%88-%DA%86%D9%86%D8%AF-%D8%AC%D8%AF%D9%88%D9%84",
+   "source": "isignal.ir",
+   "url": "https://isignal.ir/news/%d9%82%db%8c%d9%85%d8%aa-%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-7/",
    "status": "ok",
-   "count": 53,
+   "count": 27,
    "date": "2026-12-20",
-   "title": "قیمت محصولات ایران خودرو و سایپا امروز ۲۹ آذر ۱۴۰۵: کوییک، تارا، اطلس،"
+   "title": "قیمت محصولات ایران خودرو امروز یکشنبه، ۲۹ آذر ۱۴۰۵"
   }
  ]
 }
