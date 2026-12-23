@@ -1,144 +1,264 @@
 {
- "updated": "2026-12-22T22:59:57+00:00",
+ "updated": "2026-12-23T05:54:05+00:00",
  "items": [
   {
-   "name": "پژو 207 دنده‌ای TU3",
-   "price": 730000000,
-   "agency": 700000000,
-   "cat": "ایران‌خودرو",
-   "source": "fararu.com",
-   "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
-   "reportDate": "2026-12-22",
-   "kind": "scraped"
-  },
-  {
-   "name": "پژو 207 دنده‌ای TU5P",
-   "price": 970000000,
+   "name": "وانت آریسان",
+   "price": 2100000000,
    "agency": 0,
    "cat": "ایران‌خودرو",
-   "source": "fararu.com",
-   "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
-   "reportDate": "2026-12-22",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
    "kind": "scraped"
   },
   {
-   "name": "پژو 207 اتوماتیک پانوراما",
-   "price": 350000000,
-   "agency": 300000000,
+   "name": "وانت آریسان (مانیتور)",
+   "price": 2175000000,
+   "agency": 0,
    "cat": "ایران‌خودرو",
-   "source": "fararu.com",
-   "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
-   "reportDate": "2026-12-22",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
    "kind": "scraped"
   },
   {
-   "name": "تارا اتوماتیک V4 LX",
-   "price": 250000000,
-   "agency": 200000000,
+   "name": "سورن (تی یو 5 پی)",
+   "price": 3170000000,
+   "agency": 789000000,
    "cat": "ایران‌خودرو",
-   "source": "fararu.com",
-   "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
-   "reportDate": "2026-12-22",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
    "kind": "scraped"
   },
   {
-   "name": "دنا پلاس شش دنده",
-   "price": 370000000,
-   "agency": 350000000,
+   "name": "سورن ایکس یو 7 پی (رینگ فولادی)",
+   "price": 2620000000,
+   "agency": 362000000,
    "cat": "ایران‌خودرو",
-   "source": "fararu.com",
-   "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
-   "reportDate": "2026-12-22",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
    "kind": "scraped"
   },
   {
-   "name": "دنا پلاس EF7 اتوماتیک توربو آپشنال",
-   "price": 320000000,
-   "agency": 300000000,
+   "name": "سورن ایکس یو 7 پی",
+   "price": 2680000000,
+   "agency": 383000000,
    "cat": "ایران‌خودرو",
-   "source": "fararu.com",
-   "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
-   "reportDate": "2026-12-22",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
    "kind": "scraped"
   },
   {
-   "name": "رانا پلاس TU5P",
-   "price": 640000000,
-   "agency": 600000000,
+   "name": "سورن پلاس دوگانه سوز (کپسول کوچک)",
+   "price": 3090000000,
+   "agency": 632000000,
    "cat": "ایران‌خودرو",
-   "source": "fararu.com",
-   "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
-   "reportDate": "2026-12-22",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
    "kind": "scraped"
   },
   {
-   "name": "ری‌را",
-   "price": 550000000,
-   "agency": 550000000,
-   "cat": "ایران‌خودرو",
-   "source": "fararu.com",
-   "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
-   "reportDate": "2026-12-22",
-   "kind": "scraped"
-  },
-  {
-   "name": "سورن پلاس دوگانه‌سوز EF7",
-   "price": 200000000,
-   "agency": 200000000,
-   "cat": "ایران‌خودرو",
-   "source": "fararu.com",
-   "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
-   "reportDate": "2026-12-22",
-   "kind": "scraped"
-  },
-  {
-   "name": "سورن پلاس دوگانه‌سوز کپسول بزرگ",
+   "name": "سورن پلاس دوگانه سوز (کپسول بزرگ)",
    "price": 3210000000,
-   "agency": 0,
+   "agency": 746000000,
    "cat": "ایران‌خودرو",
-   "source": "nournews.ir",
-   "url": "https://nournews.ir/fa/news/376547/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-1-%D8%AF%DB%8C-1405-%D8%A7%D8%B2-%D8%AB%D8%A8%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-%D8%AA%D8%A7-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AC%DA%A9-%D9%88-%D9%87%D8%A7%DB%8C%D9%85%D8%A7-%D8%AC%D8%AF%D9%88%D9%84",
-   "reportDate": "2026-12-22",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
    "kind": "scraped"
   },
   {
-   "name": "دنا پلاس 6 دنده",
-   "price": 3290000000,
-   "agency": 0,
+   "name": "دنا پلاس ام تی 6 (رینگ فولادی)",
+   "price": 3230000000,
+   "agency": 286000000,
    "cat": "ایران‌خودرو",
-   "source": "nournews.ir",
-   "url": "https://nournews.ir/fa/news/376547/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-1-%D8%AF%DB%8C-1405-%D8%A7%D8%B2-%D8%AB%D8%A8%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-%D8%AA%D8%A7-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AC%DA%A9-%D9%88-%D9%87%D8%A7%DB%8C%D9%85%D8%A7-%D8%AC%D8%AF%D9%88%D9%84",
-   "reportDate": "2026-12-22",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "دنا پلاس ام تی 6",
+   "price": 3290000000,
+   "agency": 275000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "دنا پلاس اتوماتیک",
+   "price": 4280000000,
+   "agency": 604000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "پژو 207 موتور تی یو 3",
+   "price": 2680000000,
+   "agency": 245000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "پژو 207 دنده ای (هیدرولیک)",
+   "price": 2945000000,
+   "agency": 390000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "پژو 207 دنده ای (برقی)",
+   "price": 3040000000,
+   "agency": 469000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "پژو 207 دنده ای پانوراما (رینگ فولادی)",
+   "price": 3350000000,
+   "agency": 681000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "پژو 207 دنده ای پانوراما",
+   "price": 3425000000,
+   "agency": 722000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
    "kind": "scraped"
   },
   {
    "name": "پژو 207 اتوماتیک",
    "price": 3955000000,
-   "agency": 0,
+   "agency": 887000000,
    "cat": "ایران‌خودرو",
-   "source": "nournews.ir",
-   "url": "https://nournews.ir/fa/news/376547/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-1-%D8%AF%DB%8C-1405-%D8%A7%D8%B2-%D8%AB%D8%A8%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-%D8%AA%D8%A7-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AC%DA%A9-%D9%88-%D9%87%D8%A7%DB%8C%D9%85%D8%A7-%D8%AC%D8%AF%D9%88%D9%84",
-   "reportDate": "2026-12-22",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
    "kind": "scraped"
   },
   {
-   "name": "هایما 8S",
+   "name": "پژو 207 اتوماتیک پانوراما",
+   "price": 4212000000,
+   "agency": 1083000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "رانا پلاس",
+   "price": 2630000000,
+   "agency": 485000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "تارا دستی وی 1",
+   "price": 3140000000,
+   "agency": 239000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "تارا اتوماتیک توربو",
+   "price": 4300000000,
+   "agency": 435000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "هایما اس 5 پرو",
+   "price": 5890000000,
+   "agency": 1811000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "هایما اس 7 پرو",
+   "price": 7230000000,
+   "agency": 0,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "هایما 8 اس",
    "price": 7970000000,
-   "agency": 0,
+   "agency": 3029000000,
    "cat": "ایران‌خودرو",
-   "source": "nournews.ir",
-   "url": "https://nournews.ir/fa/news/376547/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-1-%D8%AF%DB%8C-1405-%D8%A7%D8%B2-%D8%AB%D8%A8%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-%D8%AA%D8%A7-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AC%DA%A9-%D9%88-%D9%87%D8%A7%DB%8C%D9%85%D8%A7-%D8%AC%D8%AF%D9%88%D9%84",
-   "reportDate": "2026-12-22",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
    "kind": "scraped"
   },
   {
-   "name": "فیدلیتی الیت 7 نفره",
-   "price": 7770000000,
-   "agency": 0,
-   "cat": "بهمن موتور",
-   "source": "nournews.ir",
-   "url": "https://nournews.ir/fa/news/376547/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-1-%D8%AF%DB%8C-1405-%D8%A7%D8%B2-%D8%AB%D8%A8%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-%D8%AA%D8%A7-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AC%DA%A9-%D9%88-%D9%87%D8%A7%DB%8C%D9%85%D8%A7-%D8%AC%D8%AF%D9%88%D9%84",
-   "reportDate": "2026-12-22",
+   "name": "هایما 7 ایکس",
+   "price": 6550000000,
+   "agency": 956000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "پیکاپ فوتون اتوماتیک",
+   "price": 9700000000,
+   "agency": 3353000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
+   "kind": "scraped"
+  },
+  {
+   "name": "ری را",
+   "price": 5470000000,
+   "agency": 587000000,
+   "cat": "ایران‌خودرو",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "reportDate": "2026-12-23",
    "kind": "scraped"
   },
   {
@@ -592,16 +712,6 @@
    "kind": "scraped"
   },
   {
-   "name": "جک J4",
-   "price": 3715000000,
-   "agency": 0,
-   "cat": "کرمان موتور",
-   "source": "nournews.ir",
-   "url": "https://nournews.ir/fa/news/376547/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-1-%D8%AF%DB%8C-1405-%D8%A7%D8%B2-%D8%AB%D8%A8%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-%D8%AA%D8%A7-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AC%DA%A9-%D9%88-%D9%87%D8%A7%DB%8C%D9%85%D8%A7-%D8%AC%D8%AF%D9%88%D9%84",
-   "reportDate": "2026-12-22",
-   "kind": "scraped"
-  },
-  {
    "name": "بک X3",
    "price": 4950000000,
    "agency": 0,
@@ -639,36 +749,12 @@
    "error": "جدول قیمت کافی پیدا نشد"
   },
   {
-   "source": "rokna.net",
-   "url": "https://www.rokna.net/بخش-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-65/1275510-%D9%82%DB%8C%D9%85%D8%AA-%D8%B1%D9%88%D8%B2-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B8-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AC%D8%AF%D9%88%D9%84-%DA%A9%D8%A7%D9%85%D9%84-%D9%82%DB%8C%D9%85%D8%AA-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%88-%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-%D9%87%D8%A7",
-   "status": "error",
-   "count": 0,
-   "date": "2026-12-19",
-   "error": "'ascii' codec can't encode characters in position 5-7: ordinal not in range(128)"
-  },
-  {
-   "source": "tala.ir",
-   "url": "https://www.tala.ir/news/detail/214786/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%E2%80%8C%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B8-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5--%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AE%D9%88%D8%B1%D8%AF-%D8%AC%D8%AF%D9%88%D9%84",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b3%d9%87-23",
    "status": "ok",
-   "count": 49,
-   "date": "2026-12-19",
-   "title": "قیمت محصولات ایران‌خودرو و سایپا امروز ۲۸ آذرماه ۱۴۰۵/ کاهش قیمت خودرو"
-  },
-  {
-   "source": "qudsonline.ir",
-   "url": "https://www.qudsonline.ir/news/1181626/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%DA%A9%D8%AF%D8%A7%D9%85-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7",
-   "status": "ok",
-   "count": 8,
+   "count": 27,
    "date": "2026-12-22",
-   "title": "قیمت محصولات ایران خودرو امروز سه‌شنبه ۱ دی ۱۴۰۵/ کدام خودروها بیشرین "
-  },
-  {
-   "source": "qudsonline.ir",
-   "url": "https://www.qudsonline.ir/news/1181081/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B8-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%DA%A9%D8%AF%D8%A7%D9%85-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7",
-   "status": "ok",
-   "count": 12,
-   "date": "2026-12-19",
-   "title": "قیمت محصولات ایران خودرو امروز شنبه ۲۸ آذر ۱۴۰۵/ کدام خودروها ارزان شد"
+   "title": "قیمت خودرو‌های ایران خودرو امروز سه‌شنبه ۱ دی ۱۴۰۵ + جدول"
   },
   {
    "source": "fararu.com",
@@ -677,6 +763,14 @@
    "count": 17,
    "date": "2026-12-22",
    "title": "قیمت خودروهای داخلی امروز سه‌شنبه ۱ دی ۱۴۰۵"
+  },
+  {
+   "source": "qudsonline.ir",
+   "url": "https://www.qudsonline.ir/news/1181626/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%DA%A9%D8%AF%D8%A7%D9%85-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7",
+   "status": "ok",
+   "count": 8,
+   "date": "2026-12-22",
+   "title": "قیمت محصولات ایران خودرو امروز سه‌شنبه ۱ دی ۱۴۰۵/ کدام خودروها بیشرین "
   },
   {
    "source": "qudsonline.ir",
@@ -720,20 +814,28 @@
    "error": "جدول قیمت کافی پیدا نشد"
   },
   {
-   "source": "nournews.ir",
-   "url": "https://nournews.ir/fa/news/375293/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A2%D8%B0%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D8%B1%DB%8C%D8%B2%D8%B4-%D8%A7%D9%81%D8%AA-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86%DB%8C-%D9%BE%DA%98%D9%88",
+   "source": "sarpoosh.com",
+   "url": "https://www.sarpoosh.com/car-news/car-market/car-market1405091224.html",
    "status": "ok",
-   "count": 9,
-   "date": "2026-12-19",
-   "title": "آخرین قیمت محصولات سایپا و ایران خودرو امروز ۲۸ آذر ۱۴۰۵؛بازار خودرو د"
+   "count": 13,
+   "date": "2026-12-20",
+   "title": "قیمت خودرو امروز ۲۹ آذر ۱۴۰۵؛ افت ۲۱۰ میلیونی پژو ۲۰۷ اتوماتیک (+جدول)"
   },
   {
-   "source": "nournews.ir",
-   "url": "https://nournews.ir/fa/news/376547/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-1-%D8%AF%DB%8C-1405-%D8%A7%D8%B2-%D8%AB%D8%A8%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-%D8%AA%D8%A7-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AC%DA%A9-%D9%88-%D9%87%D8%A7%DB%8C%D9%85%D8%A7-%D8%AC%D8%AF%D9%88%D9%84",
+   "source": "isignal.ir",
+   "url": "https://isignal.ir/news/%d9%82%db%8c%d9%85%d8%aa-%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4%d9%86-12/",
    "status": "ok",
-   "count": 9,
-   "date": "2026-12-22",
-   "title": "آخرین قیمت محصولات سایپا و ایران خودرو امروز سه شنبه ۱ دی ۱۴۰۵؛کاهش قی"
+   "count": 24,
+   "date": "2026-12-23",
+   "title": "قیمت محصولات ایران خودرو امروز چهارشنبه، ۲ دی ۱۴۰۵"
+  },
+  {
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%da%86%d9%87%d8%a7%d8%b1%d8%b4-3/",
+   "status": "ok",
+   "count": 26,
+   "date": "2026-12-23",
+   "title": "قیمت خودرو های ایران خودرو امروز چهارشنبه ۲ دی ۱۴۰۵ اختلاف دو بازار را"
   },
   {
    "source": "90eghtesadi.com",
@@ -752,11 +854,19 @@
    "title": "قیمت خودرو امروز ۱ دی ۱۴۰۵؛ روند بازار و جدول قیمت خودروهای داخلی و خا"
   },
   {
-   "source": "rokna.net",
-   "url": "https://www.rokna.net/بخش-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-65/1276212-%D9%82%DB%8C%D9%85%D8%AA-%D8%B1%D9%88%D8%B2-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AC%D8%AF%D9%88%D9%84-%D9%82%DB%8C%D9%85%D8%AA-%D8%A7%D9%85-%D9%88%DB%8C-%D8%A7%D9%85-%D9%81%D9%88%D9%86%DB%8C%DA%A9%D8%B3-%D9%88-%D8%AA%DB%8C%DA%AF%D9%88",
+   "source": "eghtesadonline.com",
+   "url": "https://www.eghtesadonline.com/fa/news/2183020/قیمت-محصولات-ایران-خودرو-و-سایپا-امروز-2-دی-ماه-1405-کاهش-قیمت-خودرو-شتاب-گرفت-جدول",
    "status": "error",
    "count": 0,
-   "date": "2026-12-22",
+   "date": "2026-12-23",
+   "error": "'ascii' codec can't encode characters in position 21-24: ordinal not in range(128)"
+  },
+  {
+   "source": "etemadonline.com",
+   "url": "https://www.etemadonline.com/بخش-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-22/805575-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%87%D8%A7%DB%8C-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%D8%AC%D8%AF%D9%88%D9%84",
+   "status": "error",
+   "count": 0,
+   "date": "2026-12-23",
    "error": "'ascii' codec can't encode characters in position 5-7: ordinal not in range(128)"
   }
  ]
