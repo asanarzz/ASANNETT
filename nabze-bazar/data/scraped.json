@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:42:34.559Z",
+ "updated": "2026-12-26T11:10:39.814Z",
  "items": [
   {
    "name": "مرغ زنده در مرغداری",
@@ -11843,6 +11843,448 @@
    "date": "2026-12-25",
    "reportDate": "2026-12-24",
    "kind": "scraped"
+  },
+  {
+   "name": "گوشت منجمد گوساله هندی",
+   "unit": "وارداتی",
+   "min": 700000,
+   "max": 700000,
+   "price": 700000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "گوشت منجمد گوساله برزیلی",
+   "unit": "وارداتی",
+   "min": 900000,
+   "max": 900000,
+   "price": 900000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "گوشت منجمد گوساله مغولی",
+   "unit": "وارداتی",
+   "min": 900000,
+   "max": 920000,
+   "price": null,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "قلوه گاه گوسفندی بدون استخوان",
+   "unit": "داخلی",
+   "min": 1400000,
+   "max": 1400000,
+   "price": 1400000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "گوشت چرخ کرده مخلوط منجمد",
+   "unit": "بسته بندی",
+   "min": 1253500,
+   "max": 1253500,
+   "price": 1253500,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "گوشت چرخ کرده گوسفندی خالص",
+   "unit": "داخلی",
+   "min": 1567000,
+   "max": 1567000,
+   "price": 1567000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "گوشت گردن گوسفندی ممتاز",
+   "unit": "داخلی",
+   "min": 2100000,
+   "max": 2100000,
+   "price": 2100000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "سردست گوسفندی",
+   "unit": "داخلی",
+   "min": 2145000,
+   "max": 2145000,
+   "price": 2145000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "ران گوسفندی بدون استخوان",
+   "unit": "داخلی",
+   "min": 2250000,
+   "max": 2250000,
+   "price": 2250000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "ران گوسفندی وارداتی",
+   "unit": "بسته بندی",
+   "min": 2217600,
+   "max": 2217600,
+   "price": 2217600,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "ماهیچه گوسفندی",
+   "unit": "داخلی",
+   "min": 2780000,
+   "max": 2780000,
+   "price": 2780000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "راسته گوسفندی بدون استخوان",
+   "unit": "داخلی",
+   "min": 2850000,
+   "max": 2850000,
+   "price": 2850000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "مغز ران گوسفندی",
+   "unit": "داخلی",
+   "min": 3750000,
+   "max": 3750000,
+   "price": 3750000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "فیله گوسفندی",
+   "unit": "داخلی",
+   "min": 4200000,
+   "max": 4200000,
+   "price": 4200000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "مرغ کامل",
+   "unit": "کیلوگرم",
+   "min": 370000,
+   "max": 370000,
+   "price": 370000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "ران مرغ با پوست و کمر",
+   "unit": "کیلوگرم",
+   "min": 295000,
+   "max": 295000,
+   "price": 295000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "سینه مرغ بدون پوست و استخوان",
+   "unit": "کیلوگرم",
+   "min": 678000,
+   "max": 678000,
+   "price": 678000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "فیله مرغ",
+   "unit": "کیلوگرم",
+   "min": 968000,
+   "max": 968000,
+   "price": 968000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "برنج کشت دوم ایرانی",
+   "unit": "کیلوگرم",
+   "min": 467500,
+   "max": 467500,
+   "price": 467500,
+   "cat": "برنج و غلات",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "شیرودی زرین خوشه طبرستان",
+   "unit": "کیلوگرم",
+   "min": 440000,
+   "max": 440000,
+   "price": 440000,
+   "cat": "لبنیات",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "شیرودی استخوانی",
+   "unit": "کیلوگرم",
+   "min": 360000,
+   "max": 390000,
+   "price": null,
+   "cat": "لبنیات",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "گوشت گوسفندی",
+   "unit": "۱٬۶۱۴٬۲۳۲ تومان",
+   "min": 1614232,
+   "max": 1614232,
+   "price": 1614232,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "گوشت گوساله",
+   "unit": "۱٬۳۹۸٬۹۲۷ تومان",
+   "min": 1398927,
+   "max": 1398927,
+   "price": 1398927,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "گوشت مرغ",
+   "unit": "۵۱۱٬۸۲۲ تومان",
+   "min": 511822,
+   "max": 511822,
+   "price": 511822,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "برنج ایرانی",
+   "unit": "۵۵۴٬۰۷۷ تومان",
+   "min": 554077,
+   "max": 554077,
+   "price": 554077,
+   "cat": "برنج و غلات",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "برنج خارجی",
+   "unit": "۳۴۱٬۱۵۵ تومان",
+   "min": 341155,
+   "max": 341155,
+   "price": 341155,
+   "cat": "برنج و غلات",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "۵ کیلوگرم برنج",
+   "unit": "چمپا: ۹۶۰٬۰۰۰ تومان",
+   "min": 3400000,
+   "max": 3400000,
+   "price": 3400000,
+   "cat": "برنج و غلات",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "۱ کیلوگرم مرغ",
+   "unit": "مرغ کامل: ۳۷۰٬۰۰۰ تومان",
+   "min": 968000,
+   "max": 968000,
+   "price": 968000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "۱ کیلوگرم گوشت قرمز",
+   "unit": "گوساله منجمد هندی: ۷۰۰٬۰۰۰ تومان",
+   "min": 4200000,
+   "max": 4200000,
+   "price": 4200000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%da%af%d9%88%d8%b4%d8%aa%d8%8c-%d9%85%d8%b1%d8%ba-%d9%88-%d8%a8%d8%b1%d9%86%d8%ac-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "مرغ کامل",
+   "unit": "۳۷۰٬۰۰۰",
+   "min": 370000,
+   "max": 370000,
+   "price": 370000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d9%85%d8%a7%d9%87%db%8c-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%a7%d8%b2-%db%b1-%db%b3-%d9%85%db%8c%d9%84/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "ماهی سفید شمال",
+   "unit": "۱٬۹۰۰٬۰۰۰",
+   "min": 1900000,
+   "max": 1900000,
+   "price": 1900000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d9%85%d8%a7%d9%87%db%8c-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%a7%d8%b2-%db%b1-%db%b3-%d9%85%db%8c%d9%84/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "ماهی شیر درشت",
+   "unit": "۲٬۵۰۰٬۰۰۰",
+   "min": 2500000,
+   "max": 2500000,
+   "price": 2500000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d9%85%d8%a7%d9%87%db%8c-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%a7%d8%b2-%db%b1-%db%b3-%d9%85%db%8c%d9%84/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "خامه ماهی",
+   "unit": "کیلوگرم",
+   "min": 290000,
+   "max": 290000,
+   "price": 290000,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d9%85%d8%a7%d9%87%db%8c-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%a7%d8%b2-%db%b1-%db%b3-%d9%85%db%8c%d9%84/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
+  },
+  {
+   "name": "تیلاپیا پرورشی",
+   "unit": "کیلوگرم",
+   "min": 550000,
+   "max": 645000,
+   "price": null,
+   "cat": "پروتئین",
+   "source": "نبض قیمت",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d9%85%d8%a7%d9%87%db%8c-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b5-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%a7%d8%b2-%db%b1-%db%b3-%d9%85%db%8c%d9%84/",
+   "date": "2026-12-26",
+   "reportDate": "2026-12-26",
+   "kind": "scraped"
   }
  ],
  "log": [
@@ -11851,70 +12293,77 @@
    "name": "اقتصادنیوز",
    "status": "error",
    "msg": "لینکی با عنوان قیمت کالا در صفحه فهرست نبود (آدرس فهرست یا قالب صفحه را بررسی کنید)",
-   "at": "2026-12-25T11:41:48.498Z"
+   "at": "2026-12-26T11:10:01.431Z"
   },
   {
    "id": "didbaniran",
    "name": "دیدبان ایران",
    "status": "error",
    "msg": "لینکی با عنوان قیمت کالا در صفحه فهرست نبود (آدرس فهرست یا قالب صفحه را بررسی کنید)",
-   "at": "2026-12-25T11:41:53.596Z"
+   "at": "2026-12-26T11:10:05.535Z"
   },
   {
    "id": "ecoiran",
    "name": "اکوایران",
    "status": "ok",
-   "msg": "1 گزارش پیدا شد",
-   "at": "2026-12-25T11:41:59.192Z"
+   "msg": "2 گزارش پیدا شد",
+   "at": "2026-12-26T11:10:10.332Z"
   },
   {
    "id": "nabzgheymat",
    "name": "نبض قیمت",
    "status": "ok",
-   "msg": "2 گزارش پیدا شد",
-   "at": "2026-12-25T11:42:06.887Z"
+   "msg": "3 گزارش پیدا شد",
+   "at": "2026-12-26T11:10:14.699Z"
   },
   {
    "id": "vananews",
    "name": "وانا نیوز",
-   "status": "ok",
-   "msg": "1 گزارش پیدا شد",
-   "at": "2026-12-25T11:42:11.432Z"
+   "status": "error",
+   "msg": "لینکی با عنوان قیمت کالا در صفحه فهرست نبود (آدرس فهرست یا قالب صفحه را بررسی کنید)",
+   "at": "2026-12-26T11:10:18.938Z"
   },
   {
    "id": "avash",
    "name": "آواش",
    "status": "error",
    "msg": "لینکی با عنوان قیمت کالا در صفحه فهرست نبود (آدرس فهرست یا قالب صفحه را بررسی کنید)",
-   "at": "2026-12-25T11:42:16.182Z"
+   "at": "2026-12-26T11:10:23.293Z"
+  },
+  {
+   "id": "ecoiran:%D8%A6%D9%88%D9%84%D8%A7%D9%86",
+   "name": "اکوایران",
+   "status": "error",
+   "msg": "جدول قیمت قابل تشخیص نبود",
+   "at": "2026-12-26T11:10:28.536Z"
   },
   {
    "id": "ecoiran:D9%84%D9%88-%DA%86%D9%86%D8%AF",
    "name": "اکوایران",
    "status": "error",
    "msg": "جدول قیمت قابل تشخیص نبود",
-   "at": "2026-12-25T11:42:20.717Z"
+   "at": "2026-12-26T11:10:28.880Z"
   },
   {
-   "id": "nabzgheymat:8%af%d8%b1-%da%86%d9%86%d8%af/",
+   "id": "nabzgheymat:%b5-%d8%af%db%8c-%db%b1%db%b4/",
    "name": "نبض قیمت",
    "status": "ok",
-   "msg": "19 قلم · 2026-12-25",
-   "at": "2026-12-25T11:42:22.475Z"
+   "msg": "29 قلم · 2026-12-26",
+   "at": "2026-12-26T11:10:30.735Z"
   },
   {
-   "id": "nabzgheymat:8%a7%d8%af%db%8c-%d8%a8%d8%b1/",
+   "id": "nabzgheymat:%b1-%db%b3-%d9%85%db%8c%d9%84/",
    "name": "نبض قیمت",
    "status": "ok",
-   "msg": "16 قلم · 2026-12-25",
-   "at": "2026-12-25T11:42:27.272Z"
+   "msg": "5 قلم · 2026-12-26",
+   "at": "2026-12-26T11:10:35.227Z"
   },
   {
-   "id": "vananews:D8%A7-%D9%85%D8%A7%D9%86%D8%AF",
-   "name": "وانا نیوز",
-   "status": "ok",
-   "msg": "8 قلم · 2026-12-24",
-   "at": "2026-12-25T11:42:31.555Z"
+   "id": "nabzgheymat:%d8%b4%d8%af-%e2%94%82-%d8%a7/",
+   "name": "نبض قیمت",
+   "status": "error",
+   "msg": "جدول قیمت قابل تشخیص نبود",
+   "at": "2026-12-26T11:10:39.813Z"
   }
  ]
 }
