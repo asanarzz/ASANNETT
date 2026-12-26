@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:41:39+00:00",
+ "updated": "2026-12-26T01:07:12+00:00",
  "items": [
   {
    "name": "وانت آریسان",
@@ -262,16 +262,6 @@
    "kind": "scraped"
   },
   {
-   "name": "پارس نوآ",
-   "price": 3285000000,
-   "agency": 2525000000,
-   "cat": "سایر",
-   "source": "nabzgheymat.ir",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d8%ae%d9%84%db%8c-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b4-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%da%a9/",
-   "reportDate": "2026-12-25",
-   "kind": "scraped"
-  },
-  {
    "name": "شاین مکس هیبرید وارداتی مدل",
    "price": 5577367800,
    "agency": 4788700336,
@@ -292,12 +282,22 @@
    "kind": "scraped"
   },
   {
+   "name": "پارس نوآ",
+   "price": 3285000000,
+   "agency": 2525000000,
+   "cat": "سایر",
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d8%ae%d9%84%db%8c-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b4-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%da%a9/",
+   "reportDate": "2026-12-25",
+   "kind": "scraped"
+  },
+  {
    "name": "افت قیمت داشت و به سه میلیارد و",
    "price": 210000000,
    "agency": 0,
    "cat": "سایر",
-   "source": "nournews.ir",
-   "url": "https://nournews.ir/fa/news/377246/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%DB%B3-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7-%D8%AC%D8%AF%D9%88%D9%84",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d9%be%d9%86%d8%ac%d8%b4%d9%86%d8%a8%d9%87-%db%b3-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%aa%d8%b1%d9%85",
    "reportDate": "2026-12-24",
    "kind": "scraped"
   },
@@ -306,8 +306,8 @@
    "price": 290000000,
    "agency": 0,
    "cat": "سایر",
-   "source": "nournews.ir",
-   "url": "https://nournews.ir/fa/news/377246/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%DB%B3-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7-%D8%AC%D8%AF%D9%88%D9%84",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d9%be%d9%86%d8%ac%d8%b4%d9%86%d8%a8%d9%87-%db%b3-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%aa%d8%b1%d9%85",
    "reportDate": "2026-12-24",
    "kind": "scraped"
   },
@@ -316,8 +316,8 @@
    "price": 955000000,
    "agency": 0,
    "cat": "سایر",
-   "source": "nournews.ir",
-   "url": "https://nournews.ir/fa/news/377246/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%DB%B3-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7-%D8%AC%D8%AF%D9%88%D9%84",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d9%be%d9%86%d8%ac%d8%b4%d9%86%d8%a8%d9%87-%db%b3-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%aa%d8%b1%d9%85",
    "reportDate": "2026-12-24",
    "kind": "scraped"
   },
@@ -326,8 +326,8 @@
    "price": 960000000,
    "agency": 0,
    "cat": "سایر",
-   "source": "nournews.ir",
-   "url": "https://nournews.ir/fa/news/377246/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%DB%B3-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7-%D8%AC%D8%AF%D9%88%D9%84",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d9%be%d9%86%d8%ac%d8%b4%d9%86%d8%a8%d9%87-%db%b3-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%aa%d8%b1%d9%85",
    "reportDate": "2026-12-24",
    "kind": "scraped"
   },
@@ -336,8 +336,8 @@
    "price": 770000000,
    "agency": 0,
    "cat": "سایر",
-   "source": "nournews.ir",
-   "url": "https://nournews.ir/fa/news/377246/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%DB%B3-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7-%D8%AC%D8%AF%D9%88%D9%84",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d9%be%d9%86%d8%ac%d8%b4%d9%86%d8%a8%d9%87-%db%b3-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%aa%d8%b1%d9%85",
    "reportDate": "2026-12-24",
    "kind": "scraped"
   },
@@ -346,8 +346,38 @@
    "price": 13120000000,
    "agency": 0,
    "cat": "سایر",
-   "source": "nournews.ir",
-   "url": "https://nournews.ir/fa/news/377246/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%DB%B3-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7-%D8%AC%D8%AF%D9%88%D9%84",
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d9%be%d9%86%d8%ac%d8%b4%d9%86%d8%a8%d9%87-%db%b3-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%aa%d8%b1%d9%85",
+   "reportDate": "2026-12-24",
+   "kind": "scraped"
+  },
+  {
+   "name": "و مدل دوگانه‌سوز با کپسول بزرگ",
+   "price": 3210000000,
+   "agency": 0,
+   "cat": "سایر",
+   "source": "qudsonline.ir",
+   "url": "https://www.qudsonline.ir/news/1181810/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC-%D8%B4%D9%86%D8%A8%D9%87-%DB%B3-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AF%D8%B1%D8%AC%D8%A7",
+   "reportDate": "2026-12-24",
+   "kind": "scraped"
+  },
+  {
+   "name": "مدل دنده‌ای هیدرولیک با نرخ",
+   "price": 2945000000,
+   "agency": 0,
+   "cat": "سایر",
+   "source": "qudsonline.ir",
+   "url": "https://www.qudsonline.ir/news/1181810/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC-%D8%B4%D9%86%D8%A8%D9%87-%DB%B3-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AF%D8%B1%D8%AC%D8%A7",
+   "reportDate": "2026-12-24",
+   "kind": "scraped"
+  },
+  {
+   "name": "مدل دنده‌ای TU5P پانوراما با رینگ فولادی",
+   "price": 3350000000,
+   "agency": 0,
+   "cat": "سایر",
+   "source": "qudsonline.ir",
+   "url": "https://www.qudsonline.ir/news/1181810/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC-%D8%B4%D9%86%D8%A8%D9%87-%DB%B3-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AF%D8%B1%D8%AC%D8%A7",
    "reportDate": "2026-12-24",
    "kind": "scraped"
   },
@@ -560,36 +590,25 @@
    "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%b3%d9%81%db%8c%d8%b1-%d8%a2%d8%b1-%db%b7-%d8%a8%d9%86%d8%b2%db%8c%d9%86%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2/",
    "reportDate": "2026-12-25",
    "kind": "scraped"
-  },
-  {
-   "name": "ساینا S دنده‌ای بنزینی",
-   "price": 980000000,
-   "agency": 980000000,
-   "cat": "وارداتی",
-   "source": "fararu.com",
-   "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
-   "reportDate": "2026-12-24",
-   "kind": "scraped"
-  },
-  {
-   "name": "سورن پلاس بنزینی EF7",
-   "price": 650000000,
-   "agency": 650000000,
-   "cat": "وارداتی",
-   "source": "fararu.com",
-   "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
-   "reportDate": "2026-12-24",
-   "kind": "scraped"
   }
  ],
  "log": [
   {
-   "source": "qudsonline.ir",
-   "url": "https://www.qudsonline.ir/news/1181626/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%DA%A9%D8%AF%D8%A7%D9%85-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7",
+   "source": "khabaronline.ir",
+   "url": "https://www.khabaronline.ir/news/2318108/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A2%D8%B2%D8%A7%D8%AF-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%DA%A9%D9%88%DB%8C%DB%8C%DA%A9-%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D9%88-%DB%B2%DB%B0",
+   "status": "error",
+   "count": 1,
+   "date": "2026-12-23",
+   "title": "قیمت خودرو در بازار آزاد امروز ۲ دی ۱۴۰۵/ کوییک ۲ میلیارد و ۲۰ میلیون ",
+   "error": "جدول قیمت کافی پیدا نشد"
+  },
+  {
+   "source": "tejaratnews.com",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%d9%be%d9%86%d8%ac%d8%b4%d9%86%d8%a8%d9%87-%db%b3-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%aa%d8%b1%d9%85",
    "status": "ok",
-   "count": 8,
-   "date": "2026-12-22",
-   "title": "قیمت محصولات ایران خودرو امروز سه‌شنبه ۱ دی ۱۴۰۵/ کدام خودروها بیشرین "
+   "count": 6,
+   "date": "2026-12-24",
+   "title": "قیمت خودرو امروز پنجشنبه ۳ دی ۱۴۰۵ / ترمز افزایش قیمت خودرو کشیده شد! "
   },
   {
    "source": "ettelaat.com",
@@ -616,22 +635,6 @@
    "title": "قیمت خودروهای سایپا امروز چهارشنبه ۲ دی ۱۴۰۵ +جدول"
   },
   {
-   "source": "namnak.com",
-   "url": "https://namnak.com/car-prices-december-22-2026.p126958",
-   "status": "ok",
-   "count": 9,
-   "date": "2026-12-22",
-   "title": "قیمت خودرو امروز ۱ دی ۱۴۰۵؛ آخرین قیمت ایران خودرو، سایپا و وارداتی‌ها"
-  },
-  {
-   "source": "fararu.com",
-   "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
-   "status": "ok",
-   "count": 17,
-   "date": "2026-12-24",
-   "title": "قیمت خودروهای داخلی امروز سه‌شنبه ۱ دی ۱۴۰۵"
-  },
-  {
    "source": "rokna.net",
    "url": "https://www.rokna.net/بخش-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-65/1276874-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AC%D9%85%D8%B9%D9%87-4-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-%D9%87%D8%A7",
    "status": "error",
@@ -656,14 +659,6 @@
    "title": "قیمت خودرو امروز جمعه ۴ دی ۱۴۰۵؛ جدول قیمت بازار و نمایندگی سایپا و ای"
   },
   {
-   "source": "nabzgheymat.ir",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d8%ae%d9%84%db%8c-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b4-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%da%a9/",
-   "status": "ok",
-   "count": 51,
-   "date": "2026-12-25",
-   "title": "قیمت خودروهای داخلی امروز ۴ دی ۱۴۰۵ │ کدام ماشین‌ها گران شدند و اختلاف"
-  },
-  {
    "source": "charsooeghtesad.ir",
    "url": "https://charsooeghtesad.ir/%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7/43550/",
    "status": "ok",
@@ -672,13 +667,45 @@
    "title": "قیمت خودروهای سایپا امروز ۲ دی ۱۴۰۵؛ شاهین اتوماتیک پلاس به ۴.۳ میلیار"
   },
   {
-   "source": "khabaronline.ir",
-   "url": "https://www.khabaronline.ir/news/2318108/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A2%D8%B2%D8%A7%D8%AF-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%DA%A9%D9%88%DB%8C%DB%8C%DA%A9-%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D9%88-%DB%B2%DB%B0",
-   "status": "error",
-   "count": 3,
+   "source": "nournews.ir",
+   "url": "https://nournews.ir/fa/news/376946/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D8%AF%D8%A7%D8%B1%D8%AF-%D8%AC%D8%AF%D9%88%D9%84",
+   "status": "ok",
+   "count": 43,
    "date": "2026-12-23",
-   "title": "قیمت خودرو در بازار آزاد امروز ۲ دی ۱۴۰۵/ کوییک ۲ میلیارد و ۲۰ میلیون ",
+   "title": "قیمت محصولات ایران‌خودرو و سایپا امروز ۲ دی ۱۴۰۵؛ کاهش قیمت خودرو ادام"
+  },
+  {
+   "source": "qudsonline.ir",
+   "url": "https://www.qudsonline.ir/news/1181810/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC-%D8%B4%D9%86%D8%A8%D9%87-%DB%B3-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AF%D8%B1%D8%AC%D8%A7",
+   "status": "ok",
+   "count": 9,
+   "date": "2026-12-24",
+   "title": "قیمت محصولات ایران خودرو امروز پنج‌شنبه ۳ دی ۱۴۰۵/ بازار درجا زد"
+  },
+  {
+   "source": "hamrah-mechanic.com",
+   "url": "https://www.hamrah-mechanic.com/mag/public-online-auction-of-iran-khodro-diesel-vehicles/",
+   "status": "error",
+   "count": 1,
+   "date": "2026-12-27",
+   "title": "مزایده عمومی اینترنتی خودروهای ایران‌ خودرو دیزل از ۶ دی ۱۴۰۵ آغاز می‌",
    "error": "جدول قیمت کافی پیدا نشد"
+  },
+  {
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%b3%d9%81%db%8c%d8%b1-%d8%a2%d8%b1-%db%b7-%d8%a8%d9%86%d8%b2%db%8c%d9%86%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2/",
+   "status": "ok",
+   "count": 22,
+   "date": "2026-12-25",
+   "title": "قیمت سفیر آر ۷ بنزینی ایران خودرو امروز جمعه ۴ دی ۱۴۰۵ + جدول قیمت"
+  },
+  {
+   "source": "nabzgheymat.ir",
+   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d8%ae%d9%84%db%8c-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b4-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%e2%94%82-%da%a9/",
+   "status": "ok",
+   "count": 51,
+   "date": "2026-12-25",
+   "title": "قیمت خودروهای داخلی امروز ۴ دی ۱۴۰۵ │ کدام ماشین‌ها گران شدند و اختلاف"
   },
   {
    "source": "sharghdaily.com",
@@ -703,31 +730,6 @@
    "count": 6,
    "date": "2026-12-24",
    "title": "آخرین قیمت محصولات سایپا و ایران خودرو امروز پنجشنبه ۳ دی ۱۴۰۵؛ بازار "
-  },
-  {
-   "source": "90eghtesadi.com",
-   "url": "https://www.90eghtesadi.com/بخش-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA-12/2170261-%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%DB%8C-%D8%B4%D8%A7%D9%87%DB%8C%D9%86-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D9%BE%D9%84%D8%A7%D8%B3-%D8%A8%D9%87-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%B1%D8%B3%DB%8C%D8%AF",
-   "status": "error",
-   "count": 0,
-   "date": "2026-12-22",
-   "error": "'ascii' codec can't encode characters in position 5-7: ordinal not in range(128)"
-  },
-  {
-   "source": "nabzgheymat.ir",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d9%84%d8%a7%d8%b3%d8%aa%db%8c%da%a9-%d8%b2%d9%85%d8%b3%d8%aa%d8%a7%d9%86%db%8c-%d9%88-%d8%b2%d9%86%d8%ac%db%8c%d8%b1-%da%86%d8%b1%d8%ae-%d8%ac%d9%85%d8%b9%d9%87-%db%b4-%d8%af/",
-   "status": "error",
-   "count": 0,
-   "date": "2026-12-25",
-   "title": "قیمت لاستیک زمستانی و زنجیر چرخ جمعه ۴ دی ۱۴۰۵ اعلام شد │ هزینه آماده‌",
-   "error": "جدول قیمت کافی پیدا نشد"
-  },
-  {
-   "source": "nabzgheymat.ir",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%b3%d9%81%db%8c%d8%b1-%d8%a2%d8%b1-%db%b7-%d8%a8%d9%86%d8%b2%db%8c%d9%86%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2/",
-   "status": "ok",
-   "count": 22,
-   "date": "2026-12-25",
-   "title": "قیمت سفیر آر ۷ بنزینی ایران خودرو امروز جمعه ۴ دی ۱۴۰۵ + جدول قیمت"
   }
  ]
 }
