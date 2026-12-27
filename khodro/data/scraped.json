@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:36:36+00:00",
+ "updated": "2026-12-27T13:05:24+00:00",
  "items": [
   {
    "name": "وانت آریسان",
@@ -282,6 +282,16 @@
    "kind": "scraped"
   },
   {
+   "name": "فیدلیتی الیت هفت‌نفره نیز امروز",
+   "price": 480000000,
+   "agency": 0,
+   "cat": "بهمن موتور",
+   "source": "sarmayevabourse.ir",
+   "url": "https://sarmayevabourse.ir/31549/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b6-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%ac%d9%87%d8%b4-%db%b2%db%b8%db%b5-%d9%85%db%8c%d9%84%db%8c",
+   "reportDate": "2026-12-27",
+   "kind": "scraped"
+  },
+  {
    "name": "فیدلیتی پرستیژ",
    "price": 270000000,
    "agency": 0,
@@ -328,6 +338,16 @@
    "cat": "سایر",
    "source": "nabzgheymat.ir",
    "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%88-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1-3/",
+   "reportDate": "2026-12-27",
+   "kind": "scraped"
+  },
+  {
+   "name": "ایران‌ خودرو",
+   "price": 2180000000,
+   "agency": 0,
+   "cat": "سایر",
+   "source": "saat24.news",
+   "url": "https://www.saat24.news/news/788381/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-6-%D8%AF%DB%8C-1405",
    "reportDate": "2026-12-27",
    "kind": "scraped"
   },
@@ -664,21 +684,21 @@
   {
    "name": "ساینا S دنده‌ای بنزینی",
    "price": 980000000,
-   "agency": 980000000,
+   "agency": 0,
    "cat": "وارداتی",
    "source": "fararu.com",
    "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
-   "reportDate": "2026-12-26",
+   "reportDate": "2026-12-27",
    "kind": "scraped"
   },
   {
    "name": "سورن پلاس بنزینی EF7",
    "price": 650000000,
-   "agency": 650000000,
+   "agency": 730000000,
    "cat": "وارداتی",
    "source": "fararu.com",
    "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
-   "reportDate": "2026-12-26",
+   "reportDate": "2026-12-27",
    "kind": "scraped"
   }
  ],
@@ -711,9 +731,9 @@
    "source": "fararu.com",
    "url": "https://fararu.com/fa/news/863557/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-28-%D8%A2%D8%B0%D8%B1-1405",
    "status": "ok",
-   "count": 17,
-   "date": "2026-12-26",
-   "title": "قیمت خودروهای داخلی امروز شنبه ۵ دی ۱۴۰۵"
+   "count": 18,
+   "date": "2026-12-27",
+   "title": "قیمت خودروهای داخلی امروز یکشنبه ۶ دی ۱۴۰۵"
   },
   {
    "source": "ettelaat.com",
@@ -724,6 +744,14 @@
    "title": "قیمت خودروهای سایپا امروز جمعه ۴ دی ۱۴۰۵ +جدول"
   },
   {
+   "source": "ecoeghtesad.ir",
+   "url": "https://ecoeghtesad.ir/news/402512",
+   "status": "ok",
+   "count": 8,
+   "date": "2026-12-26",
+   "title": "قیمت خودرو امروز ۵ دی ۱۴۰۵ / ریزش قیمت خودروهای داخلی و مونتاژی در باز"
+  },
+  {
    "source": "nournews.ir",
    "url": "https://nournews.ir/fa/news/378332/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-6-%D8%AF%DB%8C-1405-%D8%AC%D9%87%D8%B4-%DB%B5%DB%B0%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-%D8%AC%D8%AF%D9%88%D9%84",
    "status": "ok",
@@ -732,12 +760,12 @@
    "title": "قیمت محصولات سایپا و ایران خودرو امروز یکشنبه ۶ دی ۱۴۰۵؛ جهش ۵۰۰ میلیو"
   },
   {
-   "source": "ecoeghtesad.ir",
-   "url": "https://ecoeghtesad.ir/news/402512",
+   "source": "saednews.com",
+   "url": "https://saednews.com/cn/10231/556145",
    "status": "ok",
-   "count": 6,
-   "date": "2026-12-26",
-   "title": "قیمت خودرو امروز ۵ دی ۱۴۰۵ / ریزش قیمت خودروهای داخلی و مونتاژی در باز"
+   "count": 10,
+   "date": "2026-12-27",
+   "title": "قیمت خودرو امروز یکشنبه 6 دی 1405 / رکوردشکنی قیمت خودروهای پرفروش در "
   },
   {
    "source": "nournews.ir",
@@ -748,12 +776,20 @@
    "title": "قیمت محصولات سایپا و ایران خودرو امروز شنبه ۵ دی ۱۴۰۵؛قیمت سورن پلاس، "
   },
   {
-   "source": "baztab.ir",
-   "url": "https://baztab.ir/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DB%B5-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%DA%A9%D8%A7%D9%87%D8%B4-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%DB%8C%DA%A9-%D9%85/",
+   "source": "sarmayevabourse.ir",
+   "url": "https://sarmayevabourse.ir/31549/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b6-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%ac%d9%87%d8%b4-%db%b2%db%b8%db%b5-%d9%85%db%8c%d9%84%db%8c",
    "status": "ok",
-   "count": 8,
-   "date": "2026-12-26",
-   "title": "قیمت خودرو ۵ دی ۱۴۰۵ / کاهش شدید قیمت یک مدل مونتاژی"
+   "count": 14,
+   "date": "2026-12-27",
+   "title": "قیمت خودرو امروز ۶ دی ۱۴۰۵/ جهش ۲۸۵ میلیونی پژو ۲۰۷ و افزایش ۵۰۰ میلیو"
+  },
+  {
+   "source": "saat24.news",
+   "url": "https://www.saat24.news/news/788381/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-6-%D8%AF%DB%8C-1405",
+   "status": "ok",
+   "count": 40,
+   "date": "2026-12-27",
+   "title": "قیمت محصولات ایران خودرو و سایپا در بازار – 6 دی 1405"
   },
   {
    "source": "nabzgheymat.ir",
@@ -764,36 +800,12 @@
    "title": "قیمت خودروهای ایران‌خودرو و سایپا امروز یکشنبه ۶ دی ۱۴۰۵ اعلام شد │ کد"
   },
   {
-   "source": "nabzgheymat.ir",
-   "url": "https://nabzgheymat.ir/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%87%d8%a7%db%8c-%d8%b3%d8%a7%db%8c%d9%be%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-%db%b6-%d8%af%db%8c-%db%b1/",
+   "source": "khabaronline.ir",
+   "url": "https://www.khabaronline.ir/news/2319291/%D8%AC%D9%87%D8%B4-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D9%85%D9%86%D8%AF-%DB%B2%DB%B5%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%DA%AF%D8%B1%D8%A7%D9%86-%D8%B4%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B6-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5",
    "status": "ok",
-   "count": 10,
+   "count": 49,
    "date": "2026-12-27",
-   "title": "قیمت خودرو های سایپا امروز یکشنبه ۶ دی ۱۴۰۵ اعلام شد │ خریدار نقدی با "
-  },
-  {
-   "source": "ettelaat.com",
-   "url": "https://www.ettelaat.com/news/185425/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D8%AA%D9%86%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B5-%D8%AF%DB%8C",
-   "status": "ok",
-   "count": 6,
-   "date": "2026-12-26",
-   "title": "تغییرات تند قیمت محصولات ایران‌خودرو و سایپا امروز شنبه ۵ دی ۱۴۰۵ +جدو"
-  },
-  {
-   "source": "qudsonline.ir",
-   "url": "https://www.qudsonline.ir/news/1182018/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B5-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D9%86%D8%A7%D9%BE%D9%84%D8%A7%D8%B3-%D8%A7%D9%85%D8%B1%D9%88%D8%B2",
-   "status": "ok",
-   "count": 8,
-   "date": "2026-12-26",
-   "title": "قیمت محصولات ایران خودرو امروز شنبه ۵ دی ۱۴۰۵/ دناپلاس امروز چند شد؟"
-  },
-  {
-   "source": "rokna.net",
-   "url": "https://www.rokna.net/بخش-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-65/1277009-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D9%88-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B5-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87-%D9%88-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D8%AC%D8%AF%D9%88%D9%84",
-   "status": "error",
-   "count": 0,
-   "date": "2026-12-26",
-   "error": "'ascii' codec can't encode characters in position 5-7: ordinal not in range(128)"
+   "title": "جهش سنگین قیمت‌ها در بازار خودرو؛ سمند ۲۵۵ میلیون تومان گران شد/ قیمت "
   },
   {
    "source": "qudsonline.ir",
@@ -811,6 +823,14 @@
    "date": "2026-12-27",
    "title": "مزایده عمومی اینترنتی خودروهای ایران‌ خودرو دیزل از ۶ دی ۱۴۰۵ آغاز می‌",
    "error": "جدول قیمت کافی پیدا نشد"
+  },
+  {
+   "source": "qudsonline.ir",
+   "url": "https://www.qudsonline.ir/news/1182018/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B5-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D9%86%D8%A7%D9%BE%D9%84%D8%A7%D8%B3-%D8%A7%D9%85%D8%B1%D9%88%D8%B2",
+   "status": "ok",
+   "count": 8,
+   "date": "2026-12-26",
+   "title": "قیمت محصولات ایران خودرو امروز شنبه ۵ دی ۱۴۰۵/ دناپلاس امروز چند شد؟"
   }
  ]
 }
